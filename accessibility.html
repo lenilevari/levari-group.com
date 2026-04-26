@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הצהרת נגישות | מאפיית לב ארי</title>
+    <meta name="description" content="הצהרת נגישות מאפיית לב ארי — תאימות ל-WCAG 2.1 AA ולתקן הישראלי ת״י 5568.">
+    <link rel="canonical" href="https://levari-group.com/accessibility.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+    :root {
+        --cream: #FFF9EA;
+        --parchment: #F5EFDE;
+        --olive: #3B3A2F;
+        --olive-light: #5A5847;
+        --gold: #B8860B;
+        --gold-dark: #7A5C00;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { font-size: 18px; scroll-behavior: smooth; }
+    body {
+        font-family: 'Rubik', sans-serif;
+        background: var(--cream);
+        color: var(--olive);
+        line-height: 1.8;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+    a { color: var(--gold-dark); text-decoration: underline; }
+    a:hover { color: var(--olive); }
+    a:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .topbar {
+        background: var(--olive);
+        color: var(--cream);
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .topbar a { color: var(--cream); text-decoration: none; font-weight: 700; }
+    .topbar .brand { font-size: 1.1rem; }
+    .topbar .back { font-size: 0.95rem; }
+    main {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 3rem 2rem;
+        flex: 1;
+        width: 100%;
+    }
+    h1 {
+        font-size: 2rem;
+        font-weight: 900;
+        margin-bottom: 0.5rem;
+        letter-spacing: 1px;
+    }
+    .lead {
+        color: var(--olive-light);
+        margin-bottom: 2rem;
+        font-size: 0.95rem;
+    }
+    h2 {
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin-top: 2rem;
+        margin-bottom: 0.8rem;
+        color: var(--olive);
+    }
+    p, li {
+        font-size: 1rem;
+        color: var(--olive-light);
+        margin-bottom: 0.8rem;
+    }
+    ul { padding-right: 1.5rem; margin-bottom: 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .contact-box {
+        background: var(--parchment);
+        border-right: 4px solid var(--gold);
+        padding: 1.2rem 1.5rem;
+        border-radius: 8px;
+        margin: 1.5rem 0;
+    }
+    .contact-box p { margin-bottom: 0.4rem; }
+    footer {
+        background: var(--olive);
+        color: var(--cream);
+        text-align: center;
+        padding: 1.5rem;
+        font-size: 0.85rem;
+    }
+    footer a { color: var(--cream); }
+    @media (max-width: 600px) {
+        html { font-size: 16px; }
+        main { padding: 2rem 1.2rem; }
+        h1 { font-size: 1.6rem; }
+    }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <a href="index.html" class="brand">מאפיית לב ארי</a>
+        <a href="index.html" class="back">← חזרה לאתר</a>
+    </header>
+    <main>
+        <h1>הצהרת נגישות</h1>
+        <p class="lead">עודכן לאחרונה: אפריל 2026</p>
+
+        <p>מאפיית לב ארי (להלן: "החברה") רואה בהנגשת האתר ערך עליון ופועלת להנגיש את שירותיה הדיגיטליים לאנשים עם מוגבלויות, מתוך אמונה כי לכל אדם מגיעה חוויית שימוש מלאה ושוויונית.</p>
+
+        <h2>תקנים ודרישות חוק</h2>
+        <p>האתר הונגש בהתאם ל:</p>
+        <ul>
+            <li>חוק שוויון זכויות לאנשים עם מוגבלות, התשנ"ח-1998</li>
+            <li>תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013</li>
+            <li>התקן הישראלי ת"י 5568 להנגשת תכנים באינטרנט ברמה AA</li>
+            <li>הנחיות WCAG 2.1 של ארגון W3C ברמת AA</li>
+        </ul>
+
+        <h2>התאמות נגישות שבוצעו באתר</h2>
+        <ul>
+            <li>ניווט מלא באמצעות מקלדת (Tab, Shift+Tab, Enter)</li>
+            <li>מבנה סמנטי תקין — כותרות היררכיות, רשימות, landmarks</li>
+            <li>טקסט חלופי (alt) לכל התמונות המשמעותיות</li>
+            <li>תוויות ARIA לכפתורים, קישורים ורכיבים אינטראקטיביים</li>
+            <li>ניגודיות צבעים מספקת בין טקסט לרקע (עומדת ב-WCAG AA)</li>
+            <li>כלי נגישות צף: הגדלת גופן, הקטנת גופן, מצב ניגודיות גבוהה</li>
+            <li>קישור "דלג לתוכן" בתחילת הדף למשתמשי קוראי מסך</li>
+            <li>סימון פוקוס ויזואלי ברור לאלמנטים אינטראקטיביים</li>
+            <li>האתר רספונסיבי ומותאם לצפייה במחשב, טאבלט וסמארטפון</li>
+            <li>שימוש בשפה ברורה ופשוטה ככל האפשר</li>
+            <li>תוכן האתר מסודר במבנה לוגי וקריא</li>
+        </ul>
+
+        <h2>מגבלות ידועות</h2>
+        <p>למרות המאמצים המושקעים בהנגשת האתר, ייתכן וחלקים מסוימים טרם הונגשו במלואם או אינם נגישים בשל אילוצים טכנולוגיים. בפרט:</p>
+        <ul>
+            <li>תכנים צד-שלישי (כגון מפות, שירותי חברתיים מוטמעים) עשויים שלא להיות נגישים במלואם</li>
+            <li>חלק מהתמונות המעוצבות (רקעים דקורטיביים) אינן נושאות טקסט חלופי מכיוון שהן דקורטיביות בלבד</li>
+            <li>אנימציות וזוויות מסוימות ניתנות לביטול באמצעות הגדרת המערכת (prefers-reduced-motion)</li>
+        </ul>
+        <p>אנו פועלים באופן שוטף לשיפור הנגישות ונשמח לקבל פניות מהמשתמשים במטרה לשפר את השירות.</p>
+
+        <h2>סקר/בדיקת נגישות אחרונה</h2>
+        <p>האתר נבדק ועודכן לאחרונה בחודש אפריל 2026. בדיקת הנגישות כללה סקירת תאימות WCAG 2.1 AA, בדיקת קוראי מסך, ובדיקת ניווט במקלדת.</p>
+
+        <h2>פנייה בנושא נגישות</h2>
+        <p>אם נתקלתם בבעיית נגישות באתר, או שיש לכם הצעה לשיפור — נשמח לשמוע ולטפל בהקדם. אנו מחויבים למתן מענה לפניות נגישות בזמן סביר.</p>
+
+        <div class="contact-box">
+            <p><strong>רכז נגישות:</strong> הנהלת מאפיית לב ארי</p>
+            <p><strong>טלפון:</strong> <a href="tel:1800209999">1-800-20-99-99</a></p>
+            <p><strong>דוא"ל:</strong> <a href="mailto:info@levari-group.com">info@levari-group.com</a></p>
+            <p><strong>וואטסאפ:</strong> <a href="https://wa.me/972549275592" target="_blank" rel="noopener">054-927-5592</a></p>
+        </div>
+
+        <p style="font-size:0.85rem;color:var(--olive-light);margin-top:2rem;">הצהרת נגישות זו נכתבה בהתאם להנחיות נציבות שוויון זכויות לאנשים עם מוגבלות. החברה שומרת לעצמה את הזכות לעדכן את ההצהרה מעת לעת.</p>
+    </main>
+    <footer>
+        <p>&copy; 2026 מאפיית לב ארי | LEV ARI GROUP — <a href="index.html">חזרה לדף הבית</a></p>
+    </footer>
+</body>
+</html>

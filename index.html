@@ -1,0 +1,1857 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מאפיית לב ארי | LEV ARI GROUP — שיווק לחמים ומאפים לבתי עסק</title>
+    <meta name="description" content="מאפיית לב ארי — שיווק לחמי מחמצת, בורקסים, חלות ומאפים מיוחדים לבתי קפה, מסעדות, אולמות אירועים, חברות קייטרינג ושפים פרטיים. הזמינו עכשיו: 1-800-20-99-99">
+    <meta property="og:title" content="מאפיית לב ארי | LEV ARI GROUP">
+    <meta property="og:description" content="שיווק לחמים ודברי מאפה לבתי עסק — בתי קפה, מסעדות, קייטרינג ועוד">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://levari-group.com">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:image" content="https://levari-group.com/images/logo.jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="מאפיית לב ארי — 1-800-20-99-99">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://levari-group.com/images/logo.jpeg">
+    <link rel="canonical" href="https://levari-group.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Suez+One&family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@300;400;600;700;800&family=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "מאפיית לב ארי",
+        "alternateName": "LEV ARI GROUP",
+        "telephone": "1-800-20-99-99",
+        "url": "https://levari-group.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "רמת גן", "addressCountry": "IL" },
+        "openingHours": ["Su-Th 08:00-17:00", "Fr 08:00-12:00"],
+        "sameAs": ["https://www.instagram.com/lev_ari_group/"]
+    }
+    </script>
+    <style>
+@font-face {
+    font-family: 'Gveret Levin';
+    src: url('fonts/GveretLevin-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+/* =============================================
+   RESET & VARIABLES
+============================================= */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+    --parchment: #FEFCF6;
+    --cream: #FFF6E6;
+    --cream-dark: #F0E6D0;
+    --olive: #4A2E1A;
+    --olive-light: #6B4A2E;
+    --olive-lighter: #8A6A48;
+    --gold: #B8860B;
+    --gold-warm: #C4972F;
+    --gold-light: #D4B064;
+    --gold-pale: rgba(184,134,11,0.08);
+    --terracotta: #A0522D;
+    --brown-deep: #2A2520;
+    --white: #FFFFFF;
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+    --shadow-md: 0 8px 30px rgba(0,0,0,0.08);
+    --shadow-lg: 0 20px 60px rgba(0,0,0,0.1);
+    --radius: 4px;
+    --transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html { scroll-behavior: smooth; font-size: 18px; }
+body {
+    font-family: 'Rubik', 'Assistant', 'David Libre', sans-serif;
+    color: var(--olive);
+    background: var(--parchment);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.7;
+}
+
+/* =============================================
+   ACCESSIBILITY
+============================================= */
+.skip-link {
+    position: absolute; top: -100%; left: 50%; transform: translateX(-50%);
+    background: var(--olive); color: var(--parchment); padding: 12px 24px;
+    z-index: 10001; font-weight: 700; text-decoration: none; border-radius: 0 0 8px 8px;
+    transition: top 0.3s;
+}
+.skip-link:focus { top: 0; }
+a:focus-visible, button:focus-visible {
+    outline: 3px solid var(--gold); outline-offset: 3px; border-radius: var(--radius);
+}
+
+/* Accessibility toolbar */
+.a11y-toolbar {
+    position: fixed; right: 12px; top: 50%; transform: translateY(-50%);
+    z-index: 950; display: flex; flex-direction: column; gap: 5px;
+    opacity: 0.6; transition: opacity 0.3s;
+}
+.a11y-toolbar:hover { opacity: 1; }
+.a11y-btn {
+    width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid var(--olive);
+    background: var(--parchment); color: var(--olive); font-size: 0.9rem;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    transition: var(--transition); box-shadow: var(--shadow-sm);
+}
+.a11y-btn:hover { background: var(--olive); color: var(--parchment); }
+.a11y-btn svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* Font size adjustments */
+html.font-large { font-size: 18px; }
+html.font-xlarge { font-size: 20px; }
+html.high-contrast { filter: contrast(1.4); }
+
+/* =============================================
+   PRELOADER
+============================================= */
+.preloader {
+    position: fixed; inset: 0; background: var(--cream);
+    z-index: 9999; display: flex; align-items: center; justify-content: center;
+    flex-direction: column; transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+.preloader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+.preloader-logo { width: 100px; height: 100px; border-radius: 50%; animation: pulse 1.5s ease-in-out infinite; }
+.preloader-text { font-family: 'Rubik', 'Suez One', serif; font-size: 1.2rem; color: var(--olive-lighter); margin-top: 1rem; letter-spacing: 3px; }
+@keyframes pulse { 0%,100%{ transform:scale(1); opacity:0.7 } 50%{ transform:scale(1.05); opacity:1 } }
+
+/* =============================================
+   NAVBAR
+============================================= */
+.navbar {
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    transition: all 0.5s ease; padding: 0 2rem;
+}
+.navbar.scrolled {
+    background: rgba(254,252,246,0.97); backdrop-filter: blur(20px);
+    box-shadow: 0 1px 0 rgba(61,61,51,0.1);
+}
+.nav-inner {
+    max-width: 1200px; margin: 0 auto; display: flex;
+    justify-content: space-between; align-items: center;
+    height: 116px; transition: height 0.4s ease;
+}
+.navbar.scrolled .nav-inner { height: 96px; }
+
+.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.nav-logo img {
+    width: 96px; height: 96px; object-fit: cover;
+    border-radius: 50%;
+    -webkit-clip-path: circle(50%); clip-path: circle(50%);
+    box-shadow: 0 4px 14px rgba(61,61,51,0.18);
+    transition: var(--transition);
+    display: block;
+}
+.navbar.scrolled .nav-logo img { width: 80px; height: 80px; }
+.nav-logo-text {
+    font-family: 'Rubik', 'Suez One', serif; font-weight: 900;
+    font-size: 1.3rem; color: var(--olive); transition: var(--transition);
+    letter-spacing: 1px;
+}
+
+.nav-links { display: flex; list-style: none; gap: 2.5rem; align-items: center; }
+.nav-links a {
+    text-decoration: none; font-family: 'Rubik', 'Suez One', serif;
+    font-weight: 600; font-size: 0.95rem; letter-spacing: 1px;
+    color: var(--olive); transition: var(--transition);
+    position: relative;
+}
+.nav-links a::after {
+    content: ''; position: absolute; bottom: -4px; right: 0;
+    width: 0; height: 1.5px; background: var(--gold);
+    transition: width 0.4s ease;
+}
+.nav-links a:hover::after { width: 100%; }
+.nav-links a:hover { color: var(--gold); }
+
+.nav-cta-link {
+    background: var(--gold) !important; color: var(--parchment) !important;
+    padding: 8px 24px; border-radius: 30px; font-weight: 700 !important;
+    letter-spacing: 0.5px;
+}
+.nav-cta-link::after { display: none !important; }
+.nav-cta-link:hover { background: var(--olive) !important; transform: scale(1.03); }
+
+.hamburger {
+    display: none; width: 30px; height: 20px; position: relative;
+    cursor: pointer; z-index: 1001; background: none; border: none;
+}
+.hamburger span {
+    position: absolute; width: 100%; height: 2px; background: var(--olive);
+    right: 0; transition: all 0.4s ease;
+}
+.hamburger span:nth-child(1) { top: 0; }
+.hamburger span:nth-child(2) { top: 9px; width: 65%; }
+.hamburger span:nth-child(3) { top: 18px; }
+.hamburger.active span { background: var(--parchment) !important; }
+.hamburger.active span:nth-child(1) { top: 9px; transform: rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { top: 9px; transform: rotate(-45deg); }
+
+/* Mobile menu */
+.mobile-menu {
+    position: fixed; inset: 0; background: var(--olive);
+    z-index: 999; display: flex; flex-direction: column;
+    justify-content: center; align-items: center; gap: 2rem;
+    opacity: 0; visibility: hidden; transition: all 0.5s ease;
+}
+.mobile-menu.active { opacity: 1; visibility: visible; }
+.mobile-menu a {
+    font-family: 'Rubik', 'Suez One', serif; font-size: 2rem;
+    font-weight: 700; color: var(--cream); text-decoration: none;
+    opacity: 0; transform: translateY(20px); transition: all 0.4s ease;
+}
+.mobile-menu.active a { opacity: 1; transform: translateY(0); }
+.mobile-menu.active a:nth-child(1) { transition-delay: 0.1s; }
+.mobile-menu.active a:nth-child(2) { transition-delay: 0.2s; }
+.mobile-menu.active a:nth-child(3) { transition-delay: 0.3s; }
+.mobile-menu.active a:nth-child(4) { transition-delay: 0.4s; }
+.mobile-menu.active a:nth-child(5) { transition-delay: 0.5s; }
+.mobile-menu.active a:nth-child(6) { transition-delay: 0.6s; }
+.mobile-menu a:hover { color: var(--gold-light); }
+
+/* =============================================
+   HERO
+============================================= */
+.hero {
+    min-height: 100vh; position: relative; overflow: hidden;
+    display: flex; flex-direction: column; align-items: center;
+    background:
+        radial-gradient(ellipse at 50% 30%, #FFF9EA 0%, #FBF1D8 50%, #F0E2BE 100%);
+    padding: 110px 2rem 0;
+}
+.hero::before {
+    content: ''; position: absolute; inset: 0;
+    background-image:
+        radial-gradient(circle at 20% 80%, rgba(184,134,11,0.06) 0%, transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(160,82,45,0.05) 0%, transparent 40%);
+    pointer-events: none;
+}
+.hero-bg { display: none; }
+.hero-content {
+    position: relative; z-index: 2; width: 100%; max-width: 1100px;
+    margin: 0 auto; text-align: center;
+    display: flex; flex-direction: column; align-items: center;
+    flex: 1; justify-content: space-between;
+}
+.hero-text {
+    padding: 2rem 0 1rem;
+    display: flex; flex-direction: column; align-items: center;
+}
+.hero-image-side {
+    width: 100%; display: flex; justify-content: center; align-items: flex-end;
+    margin-top: auto;
+}
+.hero-image-side img {
+    width: 100%; max-width: 760px; height: auto;
+    filter: drop-shadow(0 30px 40px rgba(80,55,20,0.25));
+    transform-origin: 50% 60%;
+}
+.crumb {
+    position: fixed; pointer-events: none;
+    border-radius: 50%; z-index: 9998;
+    will-change: transform, opacity;
+}
+@keyframes crumbFall {
+    0%   { transform: translate(0, 0) rotate(0deg) scale(1); opacity: 1; }
+    20%  { opacity: 0.95; }
+    100% { transform: translate(var(--dx, 0px), var(--dy, 60px)) rotate(var(--rot, 180deg)) scale(0.6); opacity: 0; }
+}
+.hero-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: 'Rubik', sans-serif;
+    font-size: 0.82rem; color: var(--olive);
+    margin-bottom: 1.8rem; font-weight: 600;
+    padding: 8px 18px 8px 14px;
+    border-radius: 100px;
+    background: #ffffff;
+    border: 1px solid rgba(184,134,11,0.18);
+    box-shadow: 0 4px 14px rgba(61,61,51,0.06);
+}
+.hero-tag .tag-emoji {
+    font-size: 1.05rem; line-height: 1;
+    display: inline-block;
+}
+.hero-tag .pulse {
+    position: relative; width: 10px; height: 10px;
+    border-radius: 50%; background: #22C55E;
+    box-shadow: 0 0 0 0 rgba(34,197,94,0.7);
+    animation: tagPulse 2s infinite;
+}
+@keyframes tagPulse {
+    0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.6); }
+    70% { box-shadow: 0 0 0 8px rgba(34,197,94,0); }
+    100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+}
+.hero-title {
+    font-family: 'Rubik', sans-serif;
+    font-size: clamp(2.6rem, 7vw, 5.4rem);
+    font-weight: 900; color: #5C3D1F; line-height: 1.05;
+    margin: 0 0 1.5rem; letter-spacing: -2px;
+    position: relative; z-index: 1;
+}
+.lev-ari-img {
+    height: 0.92em;
+    width: auto;
+    vertical-align: text-top;
+    display: inline-block;
+    transform-origin: center;
+    animation: levAriPulse 3.5s ease-in-out infinite;
+    margin-right: 1.5cm;
+}
+@keyframes levAriPulse {
+    0%, 100% { transform: scale(1) translateY(0); }
+    50%      { transform: scale(1.04) translateY(-2px); }
+}
+.hero-sub {
+    font-size: 1.15rem; color: var(--olive-light); max-width: 580px;
+    margin-bottom: 2.2rem; line-height: 1.65; font-weight: 400;
+    font-family: 'Rubik', sans-serif;
+}
+.hero-sub strong { color: var(--olive); font-weight: 700; }
+.hero-stats {
+    display: flex; gap: 2.8rem; justify-content: center;
+    margin-top: 2.2rem; flex-wrap: wrap;
+    padding-top: 2rem; border-top: 1px solid rgba(184,134,11,0.18);
+    width: 100%; max-width: 600px;
+}
+.hero-stat { text-align: center; }
+.hero-stat-num {
+    display: block; font-family: 'Rubik', sans-serif;
+    font-size: 2rem; font-weight: 900; color: var(--gold-dark);
+    line-height: 1; margin-bottom: 4px;
+    background: linear-gradient(135deg, #B8860B, #C46A3A);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hero-stat-label {
+    font-size: 0.82rem; color: var(--olive-light); font-weight: 500;
+}
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 32px; border-radius: 30px; text-decoration: none;
+    font-weight: 800; font-size: 0.95rem; letter-spacing: 0.5px;
+    transition: var(--transition); cursor: pointer; border: none;
+    font-family: 'Rubik', 'Assistant', sans-serif;
+}
+.btn-gold { background: var(--gold); color: var(--parchment); box-shadow: 0 6px 20px rgba(184,134,11,0.25); }
+.btn-gold:hover { background: var(--gold-warm); transform: translateY(-3px); box-shadow: 0 12px 30px rgba(184,134,11,0.4); }
+.btn-outline { background: rgba(255,246,230,0.85); color: var(--olive); border: 1.5px solid var(--olive); }
+.btn-outline:hover { background: var(--olive); color: var(--gold-light); border-color: var(--olive); transform: translateY(-3px); }
+.btn svg { width: 18px; height: 18px; fill: currentColor; }
+
+/* Scroll indicator */
+.scroll-hint {
+    position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+    z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 8px;
+}
+.scroll-hint span { font-size: 0.7rem; letter-spacing: 3px; color: rgba(61,61,51,0.5); }
+.scroll-mouse {
+    width: 22px; height: 34px; border: 1.5px solid rgba(61,61,51,0.4);
+    border-radius: 12px; position: relative;
+}
+.scroll-mouse::after {
+    content: ''; position: absolute; top: 6px; left: 50%; width: 3px; height: 8px;
+    margin-left: -1.5px; background: var(--gold); border-radius: 3px;
+    animation: scrollWheel 2s ease infinite;
+}
+@keyframes scrollWheel { 0%{ transform:translateY(0); opacity:1 } 100%{ transform:translateY(12px); opacity:0 } }
+
+/* =============================================
+   DECORATIVE DIVIDER (illustrated style)
+============================================= */
+.divider {
+    display: flex; align-items: center; justify-content: center;
+    padding: 2rem 0; gap: 1rem;
+}
+.divider-line { flex: 1; max-width: 120px; height: 1px; background: var(--cream-dark); }
+.divider svg { width: 40px; height: 40px; fill: var(--gold); opacity: 0.5; }
+
+/* =============================================
+   MARQUEE
+============================================= */
+.marquee { background: var(--olive); padding: 14px 0; overflow: hidden; direction: ltr; }
+.marquee-track { display: flex; }
+.marquee-item { display: flex; align-items: center; gap: 2rem; padding: 0 2rem; white-space: nowrap; flex-shrink: 0; }
+.marquee-item span {
+    font-family: 'Rubik', 'Suez One', serif; font-size: 0.9rem;
+    font-weight: 500; color: rgba(254,252,246,0.45); letter-spacing: 2px;
+}
+.marquee-dot { width: 4px; height: 4px; background: var(--gold); border-radius: 50%; opacity: 0.4; }
+
+/* =============================================
+   SECTIONS SHARED
+============================================= */
+.section { padding: 100px 2rem; }
+.section-dark { background: var(--olive); color: var(--parchment); }
+.section-cream { background: var(--cream); }
+.section-parchment { background: var(--parchment); }
+.container { max-width: 1200px; margin: 0 auto; }
+.section-header { text-align: center; margin-bottom: 60px; }
+.section-tag {
+    display: inline-block; font-family: 'Rubik', 'Suez One', serif;
+    font-size: 0.78rem; font-weight: 500; letter-spacing: 5px;
+    color: var(--gold); margin-bottom: 12px;
+}
+.section-dark .section-tag { color: var(--gold-light); }
+.section-title {
+    font-family: 'Rubik', 'Suez One', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 900;
+    line-height: 1.2; margin-bottom: 16px; letter-spacing: 2px;
+}
+.section-desc {
+    font-size: 1.1rem; max-width: 600px; margin: 0 auto;
+    line-height: 1.8; opacity: 0.7;
+}
+.section-dark .section-desc { color: rgba(254,252,246,0.55); }
+
+/* =============================================
+   ABOUT
+============================================= */
+.about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: center;
+}
+.about-img-wrap { position: relative; }
+.about-img-main {
+    width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-lg);
+}
+.about-img-float {
+    position: absolute; width: 50%; bottom: -30px; left: -20px;
+    border-radius: var(--radius); box-shadow: var(--shadow-md);
+    border: 4px solid var(--parchment);
+}
+.about-deco {
+    position: absolute; top: -15px; right: -15px;
+    width: 100px; height: 100px; border: 2px solid var(--gold);
+    border-radius: var(--radius); opacity: 0.15;
+}
+.about-illustration {
+    width: 100%; max-width: 480px; height: auto; display: block;
+    margin: 0 auto; mix-blend-mode: multiply;
+    filter: drop-shadow(0 6px 12px rgba(61,61,51,0.08));
+    transition: transform 0.6s ease;
+}
+.about-illustration:hover { transform: rotate(-2deg) scale(1.02); }
+.about-text .section-tag { text-align: right; }
+.about-text h2 {
+    font-family: 'Rubik', 'Suez One', serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 900;
+    line-height: 1.25; margin-bottom: 1.5rem; letter-spacing: 2px;
+}
+.about-text p { font-size: 1.05rem; line-height: 1.9; color: var(--olive-light); margin-bottom: 1.2rem; }
+.about-features { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 2rem; }
+.about-feat { display: flex; align-items: flex-start; gap: 12px; }
+.about-feat-icon {
+    width: 44px; height: 44px; min-width: 44px;
+    background: var(--gold-pale); border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+}
+.about-feat-icon svg { width: 20px; height: 20px; fill: var(--gold); }
+.about-feat h4 { font-size: 0.92rem; font-weight: 800; margin-bottom: 2px; }
+.about-feat span { font-size: 0.8rem; color: var(--olive-lighter); }
+
+/* =============================================
+   NICHES - WHO WE SERVE (illustrated cards)
+============================================= */
+.niches-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    perspective: 1200px;
+}
+.niche-card {
+    background: var(--parchment); border-radius: var(--radius);
+    padding: 40px 30px; text-align: center;
+    border: 1px solid rgba(61,61,51,0.08);
+    transition: transform 0.4s cubic-bezier(.2,.8,.3,1), box-shadow 0.4s ease;
+    position: relative; overflow: hidden;
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+.niche-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0;
+    height: 3px; background: var(--gold); transform: scaleX(0);
+    transition: transform 0.4s ease; transform-origin: right;
+}
+.niche-card:hover::before { transform: scaleX(1); transform-origin: left; }
+.niche-card.tilting {
+    transform: perspective(900px)
+               rotateX(var(--ry, 0deg))
+               rotateY(var(--rx, 0deg))
+               translateY(-6px);
+    box-shadow: var(--shadow-md);
+    transition: box-shadow 0.4s ease;
+}
+.niche-card .niche-icon, .niche-card h3, .niche-card p {
+    transition: transform 0.4s cubic-bezier(.2,.8,.3,1);
+}
+.niche-card.tilting .niche-icon {
+    transform: translate3d(var(--mx, 0px), var(--my, 0px), 30px);
+}
+.niche-card.tilting h3 {
+    transform: translate3d(calc(var(--mx, 0px) * 0.5), calc(var(--my, 0px) * 0.5), 20px);
+}
+.niche-card.tilting p {
+    transform: translate3d(calc(var(--mx, 0px) * 0.3), calc(var(--my, 0px) * 0.3), 10px);
+}
+.niche-icon {
+    width: 80px; height: 80px; margin: 0 auto 20px;
+    display: flex; align-items: center; justify-content: center;
+}
+.niche-icon svg { width: 60px; height: 60px; stroke: var(--gold); stroke-width: 1; fill: none; }
+.niche-card h3 {
+    font-family: 'Rubik', 'Suez One', serif; font-size: 1.3rem;
+    font-weight: 700; margin-bottom: 10px; letter-spacing: 1px;
+}
+.niche-card p { font-size: 0.92rem; color: var(--olive-lighter); line-height: 1.7; }
+
+/* =============================================
+   PRODUCTS
+============================================= */
+.filter-bar { display: none; }
+
+/* Flip Category Cards - title front, illustration back */
+.category-cards {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+    margin-bottom: 40px;
+}
+.cat-card {
+    position: relative; aspect-ratio: 1 / 1.05;
+    background: none; border: none; padding: 0;
+    cursor: pointer; font-family: inherit;
+    perspective: 1400px;
+}
+.cat-card-inner {
+    position: relative; width: 100%; height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.75s cubic-bezier(.4,.6,.3,1);
+}
+.cat-card:hover .cat-card-inner,
+.cat-card.flipped .cat-card-inner { transform: rotateY(180deg); }
+.cat-front, .cat-back {
+    position: absolute; inset: 0; border-radius: 20px;
+    backface-visibility: hidden; -webkit-backface-visibility: hidden;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(61,61,51,0.10);
+    transition: box-shadow 0.4s ease;
+    display: flex; align-items: center; justify-content: center;
+}
+.cat-card:hover .cat-front,
+.cat-card:hover .cat-back { box-shadow: 0 18px 38px rgba(61,61,51,0.18); }
+.cat-front {
+    background: linear-gradient(135deg, #FFFCF1 0%, #F5EFDE 70%, #EAE0C0 100%);
+    text-align: center; padding: 1.5rem;
+}
+.cat-front h3 {
+    font-family: 'Rubik', 'Suez One', serif;
+    font-size: clamp(1.3rem, 2.4vw, 1.9rem);
+    font-weight: 900;
+    background: linear-gradient(135deg, #B8860B, #C46A3A);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 0.5px;
+    line-height: 1.2; margin: 0;
+}
+.cat-back {
+    background: linear-gradient(135deg, #FFFCF1 0%, #F5EFDE 100%);
+    transform: rotateY(180deg);
+    padding: 0;
+}
+.cat-back img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* Hide all old elements */
+.cat-mark, .cat-flourish, .cat-arrow-btn, .cat-img { display: none !important; }
+
+/* Touch devices - skip flip, show image + title overlay */
+@media (hover: none) {
+    .cat-card-inner { transform: none !important; transform-style: flat; }
+    .cat-back {
+        transform: none !important;
+        -webkit-backface-visibility: visible !important;
+        backface-visibility: visible !important;
+        z-index: 1;
+    }
+    .cat-front {
+        background: transparent !important;
+        -webkit-backface-visibility: visible !important;
+        backface-visibility: visible !important;
+        z-index: 2;
+        align-items: flex-end !important;
+        padding: 0 !important;
+        pointer-events: none;
+    }
+    .cat-front::before {
+        content: ''; position: absolute; inset: 0;
+        background: linear-gradient(180deg, transparent 0%, transparent 50%, rgba(40,22,10,0.78) 100%);
+        z-index: 0;
+    }
+    .cat-front h3 {
+        background: none !important;
+        -webkit-background-clip: initial !important;
+        background-clip: initial !important;
+        color: #FFF6E6 !important;
+        -webkit-text-fill-color: #FFF6E6 !important;
+        font-size: clamp(0.95rem, 4vw, 1.3rem) !important;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.65);
+        padding: 0 14px 14px !important;
+        line-height: 1.2 !important;
+        position: relative; z-index: 2;
+    }
+}
+
+/* Modal */
+.cat-modal {
+    position: fixed; inset: 0; z-index: 9999;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(20,20,15,0.65); backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    opacity: 0; pointer-events: none; transition: opacity 0.35s ease;
+    padding: 2rem 1rem;
+}
+.cat-modal.open { opacity: 1; pointer-events: auto; }
+.cat-modal-dialog {
+    background: var(--cream); border-radius: var(--radius);
+    max-width: 1200px; width: 100%; max-height: 90vh;
+    overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    transform: scale(0.92) translateY(20px); transition: transform 0.4s cubic-bezier(.3,.7,.3,1);
+}
+.cat-modal.open .cat-modal-dialog { transform: scale(1) translateY(0); }
+.cat-modal-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.5rem 2rem; border-bottom: 1px solid rgba(61,61,51,0.10);
+    background: linear-gradient(180deg, var(--parchment), var(--cream));
+}
+.cat-modal-title {
+    font-family: 'Rubik', sans-serif; font-size: 1.6rem; font-weight: 800;
+    color: var(--olive); letter-spacing: 1px;
+}
+.cat-modal-title .cat-modal-count {
+    font-size: 0.85rem; font-weight: 500; color: var(--olive-light);
+    margin-right: 0.8rem; background: rgba(184,134,11,0.12);
+    padding: 4px 12px; border-radius: 20px;
+}
+.cat-modal-close {
+    width: 42px; height: 42px; border-radius: 50%; border: none;
+    background: rgba(61,61,51,0.08); color: var(--olive);
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    transition: var(--transition);
+}
+.cat-modal-close:hover { background: var(--olive); color: var(--cream); transform: rotate(90deg); }
+.cat-modal-close svg { width: 18px; height: 18px; fill: currentColor; }
+.cat-modal-body {
+    overflow-y: auto; padding: 2rem;
+    background: var(--cream);
+}
+.cat-modal-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+}
+.cat-modal-empty { text-align: center; padding: 3rem; color: var(--olive-light); }
+
+/* Hide main products grid - shown only via modal */
+#products .products-grid { display: none; }
+.products-promo-row {
+    max-width: 720px; margin: 40px auto 0;
+}
+.promo-card-elegant {
+    position: relative;
+    background: linear-gradient(135deg, #FFFCF1 0%, #F5EFDE 70%, #EAE0C0 100%);
+    border-radius: 20px; padding: 2.5rem 2rem;
+    text-align: center; overflow: hidden;
+    box-shadow: 0 8px 24px rgba(61,61,51,0.10);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.promo-card-elegant:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(61,61,51,0.16);
+}
+.promo-logo-bg, .promo-plus { display: none; }
+.promo-content { position: relative; z-index: 1; }
+.promo-content h3 {
+    font-family: 'Rubik', 'Suez One', serif;
+    font-size: clamp(1.4rem, 2.6vw, 2rem);
+    font-weight: 900;
+    background: linear-gradient(135deg, #B8860B, #C46A3A);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 0.5px;
+    line-height: 1.25; margin: 0 0 0.6rem;
+}
+.promo-content p {
+    font-size: 1rem; color: var(--olive-light); font-weight: 500;
+}
+
+.products-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+}
+.p-card {
+    position: relative; border-radius: var(--radius); overflow: hidden;
+    height: 340px; cursor: pointer; transition: var(--transition);
+}
+.p-card.hidden-card { display: none; }
+.p-card img {
+    width: 100%; height: 100%; object-fit: cover;
+    object-position: center 20%;
+    transition: transform 1s ease, filter 0.5s ease;
+}
+.p-card:hover img { transform: scale(1.08); filter: brightness(0.8); }
+.p-card .p-overlay {
+    position: absolute; inset: 0; display: flex;
+    flex-direction: column; justify-content: flex-end; padding: 24px;
+    background: linear-gradient(0deg, rgba(42,37,32,0.85) 0%, rgba(42,37,32,0.2) 50%, transparent 100%);
+    transition: var(--transition);
+}
+.p-card:hover .p-overlay {
+    background: linear-gradient(0deg, rgba(42,37,32,0.95) 0%, rgba(42,37,32,0.4) 60%, rgba(42,37,32,0.1) 100%);
+}
+.p-card .p-label {
+    font-size: 0.6rem; font-weight: 700; letter-spacing: 2.5px;
+    color: var(--gold-light); text-transform: uppercase; margin-bottom: 3px;
+    opacity: 0; transform: translateY(8px); transition: all 0.4s ease 0.1s;
+}
+.p-card:hover .p-label { opacity: 1; transform: translateY(0); }
+.p-card .p-name {
+    font-family: 'Rubik', 'Suez One', serif; font-size: 1.05rem;
+    font-weight: 700; color: var(--parchment); transition: transform 0.4s ease;
+    min-height: 2.4rem; line-height: 1.25;
+    display: flex; align-items: flex-end;
+}
+.p-card:hover .p-name { transform: translateY(-4px); }
+.p-card .p-desc {
+    font-size: 0.75rem; color: rgba(254,252,246,0.55); margin-top: 3px;
+    opacity: 0; transform: translateY(8px); transition: all 0.4s ease 0.15s;
+    min-height: 2.4em; line-height: 1.35;
+}
+.p-card:hover .p-desc { opacity: 1; transform: translateY(0); }
+.p-card .p-badge {
+    position: absolute; top: 16px; right: 16px;
+    background: var(--terracotta); color: var(--parchment);
+    padding: 4px 14px; border-radius: 20px; font-size: 0.72rem;
+    font-weight: 800; letter-spacing: 1px; z-index: 2;
+}
+
+/* =============================================
+   PARALLAX BANNER
+============================================= */
+.parallax-section {
+    position: relative; min-height: 50vh; display: flex;
+    align-items: center; justify-content: center; overflow: hidden;
+}
+.parallax-bg {
+    position: absolute; inset: -15%; background-size: cover;
+    background-position: center; filter: brightness(0.25);
+    will-change: transform;
+}
+.parallax-content {
+    position: relative; z-index: 2; text-align: center;
+    padding: 4rem 2rem; max-width: 900px;
+}
+.parallax-content h2 span { display: block; white-space: nowrap; }
+.parallax-content h2 {
+    font-family: 'Rubik', 'Suez One', serif;
+    font-size: clamp(2rem, 4.5vw, 3.5rem); font-weight: 900;
+    color: var(--parchment); margin-bottom: 16px; letter-spacing: 2px;
+}
+.parallax-content p {
+    font-size: 1.15rem; color: rgba(254,252,246,0.6);
+    margin-bottom: 2rem; line-height: 1.8;
+}
+
+/* =============================================
+   STATS
+============================================= */
+.stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    max-width: 900px; margin: 0 auto; text-align: center;
+}
+.stat { padding: 2rem; position: relative; }
+.stat:not(:last-child)::after {
+    content: ''; position: absolute; left: 0; top: 25%; height: 50%;
+    width: 1px; background: rgba(254,252,246,0.1);
+}
+.stat-num {
+    font-family: 'Rubik', 'Suez One', serif; font-size: 3rem;
+    font-weight: 900; color: var(--gold-light); line-height: 1;
+}
+.stat-txt { font-size: 0.88rem; color: rgba(254,252,246,0.45); margin-top: 8px; font-weight: 600; }
+
+/* =============================================
+   CONTACT
+============================================= */
+.contact-layout {
+    display: flex; justify-content: center;
+}
+.contact-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 720px; margin: 0 auto; }
+.c-card {
+    background: var(--white); border-radius: var(--radius); padding: 28px 20px;
+    text-align: center; border: 1px solid rgba(61,61,51,0.06);
+    transition: var(--transition); position: relative; overflow: hidden;
+}
+.c-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0;
+    height: 2px; background: var(--gold); transform: scaleX(0);
+    transition: transform 0.4s ease; transform-origin: right;
+}
+.c-card:hover::before { transform: scaleX(1); transform-origin: left; }
+.c-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+.c-card-icon {
+    width: 48px; height: 48px; background: var(--gold-pale);
+    border-radius: 12px; display: flex; align-items: center;
+    justify-content: center; margin: 0 auto 12px;
+}
+.c-card-icon svg { width: 22px; height: 22px; fill: var(--gold); }
+.c-card h4 { font-size: 0.7rem; font-weight: 800; color: var(--olive-lighter); letter-spacing: 3px; margin-bottom: 6px; }
+.c-card p, .c-card a { font-size: 1rem; font-weight: 700; color: var(--olive); text-decoration: none; }
+.c-card a:hover { color: var(--gold); }
+.c-card .sub { font-size: 0.8rem; font-weight: 400; color: var(--olive-lighter); margin-top: 4px; }
+.contact-map {
+    border-radius: var(--radius); overflow: hidden; height: 100%; min-height: 380px;
+    box-shadow: var(--shadow-sm); border: 1px solid rgba(61,61,51,0.06);
+}
+.contact-map iframe { width: 100%; height: 100%; min-height: 380px; border: none; }
+
+/* =============================================
+   ACCESSIBILITY STATEMENT
+============================================= */
+.a11y-statement {
+    background: var(--cream); border-top: 1px solid rgba(61,61,51,0.06);
+}
+.a11y-statement-inner {
+    max-width: 800px; margin: 0 auto;
+}
+.a11y-statement h2 {
+    font-family: 'Rubik', 'Suez One', serif; font-size: 1.8rem;
+    font-weight: 900; margin-bottom: 1.5rem; letter-spacing: 1px;
+}
+.a11y-statement p, .a11y-statement li {
+    font-size: 0.95rem; line-height: 1.8; color: var(--olive-light); margin-bottom: 0.8rem;
+}
+.a11y-statement ul { padding-right: 1.5rem; margin-bottom: 1rem; }
+
+/* =============================================
+   CTA
+============================================= */
+.cta {
+    background: var(--olive); padding: 80px 2rem; text-align: center;
+    position: relative; overflow: hidden;
+}
+.cta::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(184,134,11,0.1) 0%, transparent 60%);
+}
+.cta h2 {
+    font-family: 'Rubik', 'Suez One', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 900;
+    color: var(--parchment); margin-bottom: 10px; position: relative; letter-spacing: 2px;
+}
+.cta p { font-size: 1.05rem; color: rgba(254,252,246,0.4); margin-bottom: 2rem; position: relative; }
+
+/* =============================================
+   FOOTER
+============================================= */
+.footer { background: var(--brown-deep); padding: 60px 2rem 20px; }
+.footer-grid {
+    max-width: 1200px; margin: 0 auto; display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px;
+    padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.footer-brand img { height: 60px; border-radius: 50%; margin-bottom: 1rem; opacity: 0.85; }
+.footer-brand p { font-size: 0.88rem; color: rgba(255,255,255,0.3); line-height: 1.8; max-width: 280px; }
+.footer-col h4 {
+    font-size: 0.72rem; font-weight: 800; color: var(--gold);
+    letter-spacing: 3px; margin-bottom: 1.2rem;
+}
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: 0.7rem; }
+.footer-col a { color: rgba(255,255,255,0.35); text-decoration: none; font-size: 0.88rem; transition: var(--transition); }
+.footer-col a:hover { color: var(--gold-light); padding-right: 4px; }
+.footer-social { display: flex; gap: 8px; }
+.footer-social a {
+    width: 42px; height: 42px; border-radius: 12px;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    border: none;
+    display: flex; align-items: center; justify-content: center;
+    transition: var(--transition); text-decoration: none;
+    box-shadow: 0 3px 10px rgba(220,39,67,0.25);
+}
+.footer-social a:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(220,39,67,0.45); }
+.footer-social svg { width: 18px; height: 18px; fill: #fff; }
+.footer-social a:hover svg { fill: #fff; }
+.footer-bottom {
+    max-width: 1200px; margin: 0 auto; padding-top: 20px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.footer-bottom p { font-size: 0.75rem; color: rgba(255,255,255,0.15); }
+.footer-bottom-links { display: flex; gap: 1.5rem; }
+.footer-bottom-links a { font-size: 0.75rem; color: rgba(255,255,255,0.2); text-decoration: none; transition: var(--transition); }
+.footer-bottom-links a:hover { color: var(--gold-light); }
+
+/* =============================================
+   WHATSAPP
+============================================= */
+.whatsapp-float {
+    position: fixed; bottom: 28px; left: 28px; width: 58px; height: 58px;
+    border-radius: 50%; background: #25D366; display: flex;
+    align-items: center; justify-content: center; z-index: 900;
+    box-shadow: 0 4px 15px rgba(37,211,102,0.4); transition: var(--transition);
+    animation: waPulse 2.5s ease-in-out infinite; text-decoration: none;
+}
+.whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 25px rgba(37,211,102,0.5); }
+.whatsapp-float svg { width: 30px; height: 30px; fill: white; }
+@keyframes waPulse {
+    0%,100% { box-shadow: 0 4px 15px rgba(37,211,102,0.4) }
+    50% { box-shadow: 0 4px 25px rgba(37,211,102,0.6), 0 0 0 8px rgba(37,211,102,0.08) }
+}
+.instagram-float {
+    position: fixed; bottom: 96px; left: 28px; width: 58px; height: 58px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    display: flex; align-items: center; justify-content: center; z-index: 900;
+    box-shadow: 0 4px 15px rgba(220,39,67,0.4); transition: var(--transition);
+    animation: igPulse 2.5s ease-in-out infinite 1.25s; text-decoration: none;
+}
+.instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 25px rgba(220,39,67,0.55); }
+.instagram-float svg { width: 28px; height: 28px; fill: white; }
+@keyframes igPulse {
+    0%,100% { box-shadow: 0 4px 15px rgba(220,39,67,0.4) }
+    50% { box-shadow: 0 4px 25px rgba(220,39,67,0.6), 0 0 0 8px rgba(220,39,67,0.10) }
+}
+
+/* =============================================
+   SCROLL REVEAL
+============================================= */
+.sr { opacity: 0; transform: translateY(25px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.sr.in { opacity: 1; transform: translateY(0); }
+.sr-d1 { transition-delay: 0.1s; }
+.sr-d2 { transition-delay: 0.2s; }
+.sr-d3 { transition-delay: 0.3s; }
+.sr-d4 { transition-delay: 0.4s; }
+.sr-d5 { transition-delay: 0.5s; }
+.sr-left { opacity: 0; transform: translateX(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.sr-right { opacity: 0; transform: translateX(-40px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.sr-left.in, .sr-right.in { opacity: 1; transform: translateX(0); }
+
+/* =============================================
+   RESPONSIVE
+============================================= */
+@media (max-width: 1024px) {
+    .about-grid { display: block; }
+    .about-img-wrap {
+        float: right; width: 42%; margin: 4px 0 8px 14px;
+        shape-outside: none;
+    }
+    .about-illustration {
+        max-width: 100%; margin: 0;
+        animation: aboutFloat 5s ease-in-out infinite alternate;
+    }
+    @keyframes aboutFloat {
+        from { transform: translateY(0) rotate(-1deg); }
+        to { transform: translateY(-4px) rotate(1deg); }
+    }
+    .about-text { display: block; }
+    .about-text .section-tag { text-align: right; display: inline-block; font-size: 0.7rem; margin-bottom: 0.6rem; }
+    .about-text h2 {
+        font-size: 1.4rem; letter-spacing: 0.3px;
+        margin-bottom: 0.7rem; text-align: right; line-height: 1.25;
+    }
+    .about-text p {
+        font-size: 0.9rem; line-height: 1.65; margin-bottom: 0.7rem;
+        text-align: right;
+    }
+    .about-features {
+        clear: both;
+        grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 1.2rem;
+    }
+    .about-feat-icon { width: 36px; height: 36px; min-width: 36px; }
+    .about-feat-icon svg { width: 18px; height: 18px; }
+    .about-feat h4 { font-size: 0.88rem; margin-bottom: 2px; }
+    .about-feat span { font-size: 0.75rem; line-height: 1.3; }
+    .about-deco { display: none; }
+    .niches-grid { grid-template-columns: repeat(2, 1fr); }
+    .products-grid { grid-template-columns: repeat(3, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+    .navbar { padding: 0 1rem; }
+    .nav-links { display: none; }
+    .hamburger { display: block; }
+    .hero { min-height: 100svh; padding: 90px 1rem 0; }
+    .hero-content { max-width: 100%; }
+    .hero-text { padding: 0.5rem 0 0.5rem; }
+    .hero-image-side img { max-width: 100%; }
+    .hero-title { font-size: 2rem; margin-bottom: 0.6rem; letter-spacing: 0.5px; }
+    .hero-sub { font-size: 0.95rem; margin-bottom: 1.2rem; max-width: 100%; line-height: 1.55; }
+    .hero-tag { margin-bottom: 0.7rem; font-size: 0.65rem; letter-spacing: 2.5px; padding: 5px 14px; }
+    .hero-actions { gap: 0.6rem; justify-content: center; }
+    .hero-actions .btn { padding: 11px 22px; font-size: 0.9rem; }
+    .hero-stats { gap: 1.5rem; padding-top: 1.5rem; margin-top: 1.5rem; }
+    .hero-stat-num { font-size: 1.5rem; }
+    .hero-stat-label { font-size: 0.72rem; }
+    .hero-tag { font-size: 0.72rem; padding: 6px 14px 6px 12px; }
+    .section { padding: 60px 1.5rem; }
+    .niches-grid { grid-template-columns: 1fr; gap: 16px; }
+    .niche-card { padding: 28px 20px; }
+    .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .p-card { height: 280px; }
+    .p-card .p-overlay { opacity: 1 !important; }
+    .p-card .p-label, .p-card .p-desc { opacity: 1 !important; transform: none !important; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .stat:not(:last-child)::after { display: none; }
+    .contact-layout { grid-template-columns: 1fr; }
+    .contact-cards { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+    .footer-bottom-links { justify-content: center; }
+    .scroll-hint { display: none; }
+    .a11y-toolbar { right: 10px; }
+    .custom-cursor { display: none !important; }
+    .filter-btn { font-size: 0.8rem; padding: 6px 14px; }
+    .category-cards { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .cat-card h3 { font-size: 0.95rem; padding: 14px 8px 16px; }
+    .cat-img { padding: 18px 16px 0; }
+    .cat-modal-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .cat-modal-header { padding: 1rem 1.2rem; }
+    .cat-modal-title { font-size: 1.15rem; }
+    .cat-modal-body { padding: 1rem; }
+    .cat-modal { padding: 1rem 0.5rem; }
+    .parallax-bg { background-attachment: scroll !important; }
+}
+@media (max-width: 480px) {
+    .products-grid { grid-template-columns: 1fr; }
+    .p-card { height: 320px; }
+    .contact-cards { grid-template-columns: 1fr; }
+    .about-features { grid-template-columns: 1fr; }
+    .hero-title { font-size: 2.5rem; }
+}
+    </style>
+</head>
+<body>
+
+<!-- SKIP LINK -->
+<a href="#main-content" class="skip-link">דלג לתוכן הראשי</a>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+    <img src="images/logo.jpeg" alt="לב ארי" class="preloader-logo" width="100" height="100">
+    <span class="preloader-text">LEV ARI GROUP</span>
+</div>
+
+<!-- ACCESSIBILITY TOOLBAR -->
+<div class="a11y-toolbar" role="toolbar" aria-label="כלי נגישות">
+    <button class="a11y-btn" id="fontUp" title="הגדל גופן" aria-label="הגדל גופן">א+</button>
+    <button class="a11y-btn" id="fontDown" title="הקטן גופן" aria-label="הקטן גופן">א-</button>
+    <button class="a11y-btn" id="contrastToggle" title="ניגודיות גבוהה" aria-label="ניגודיות גבוהה">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18V4c4.41 0 8 3.59 8 8s-3.59 8-8 8z"/></svg>
+    </button>
+    <button class="a11y-btn" id="a11yOpen" title="הצהרת נגישות" aria-label="הצהרת נגישות">
+        <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
+    </button>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="custom-cursor" id="cursor" style="width:32px;height:32px;border-radius:50%;position:fixed;pointer-events:none;z-index:10000;opacity:0;transition:opacity 0.3s ease,transform 0.18s ease;background-image:url('images/logo.jpeg');background-size:cover;background-position:center;-webkit-clip-path:circle(50%);clip-path:circle(50%);box-shadow:0 2px 8px rgba(61,61,51,0.25);transform:translate(-50%,-50%);will-change:transform,opacity;mix-blend-mode:normal;filter:saturate(0.85);"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="ניווט ראשי">
+    <div class="nav-inner">
+        <a href="#home" class="nav-logo">
+            <img src="images/logo.jpeg" alt="מאפיית לב ארי" width="56" height="56">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">ראשי</a></li>
+            <li><a href="#about">מי אנחנו</a></li>
+            <li><a href="#clients">הלקוחות שלנו</a></li>
+            <li><a href="#products">הלחמים</a></li>
+            <li><a href="#contact">צור קשר</a></li>
+            <li><a href="tel:1800209999" class="nav-cta-link">1-800-20-99-99</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="תפריט" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="תפריט נייד">
+    <a href="#home" onclick="closeMobile()">ראשי</a>
+    <a href="#about" onclick="closeMobile()">מי אנחנו</a>
+    <a href="#clients" onclick="closeMobile()">הלקוחות שלנו</a>
+    <a href="#products" onclick="closeMobile()">הלחמים</a>
+    <a href="#contact" onclick="closeMobile()">צור קשר</a>
+    <a href="tel:1800209999" onclick="closeMobile()">1-800-20-99-99</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <span class="hero-tag">
+            <span class="tag-emoji" aria-hidden="true">🚚</span>
+            שיווק לחמים ודברי מאפה למגוון בתי עסק
+        </span>
+        <h1 class="hero-title">מאפיית <img src="images/lev-ari-text.png" alt="לב ארי" class="lev-ari-img"></h1>
+        <p class="hero-sub">המובילים בשיווק לחמי בוטיק ודברי מאפה עם המון אהבה - היישר מהתנור ועד לבית העסק שלכם ❤️🦁</p>
+        <div class="hero-actions">
+            <a href="tel:1800209999" class="btn btn-gold">
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                להזמנות
+            </a>
+            <a href="#products" class="btn btn-outline">גלו את הלחמים שלנו</a>
+        </div>
+      </div>
+      <div class="hero-image-side">
+        <img src="images/hero-breads-transparent.png" alt="איור של מגוון לחמים אומנותיים">
+      </div>
+    </div>
+    <div class="scroll-hint">
+        <span>SCROLL</span>
+        <div class="scroll-mouse"></div>
+    </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-item"><span>לחמי מחמצת</span><div class="marquee-dot"></div></div>
+        <div class="marquee-item"><span>חלות ושמיניות</span><div class="marquee-dot"></div></div>
+        <div class="marquee-item"><span>בייגלים ולחמניות</span><div class="marquee-dot"></div></div>
+        <div class="marquee-item"><span>באגטים ופיתות</span><div class="marquee-dot"></div></div>
+        <div class="marquee-item"><span>פרנות ופוקצ'ות</span><div class="marquee-dot"></div></div>
+        <div class="marquee-item"><span>בורקסים ומאפים מתוקים</span><div class="marquee-dot"></div></div>
+    </div>
+</div>
+<script>
+(function(){
+    const track = document.getElementById('marqueeTrack');
+    const origItems = Array.from(track.children);
+    const numOriginal = origItems.length;
+    // שכפול עד שיש מספיק למלא מסך פי 4
+    while(track.scrollWidth < window.innerWidth * 4){
+        origItems.forEach(item => track.appendChild(item.cloneNode(true)));
+    }
+    // חישוב רוחב סט אחד ע"י מדידת מיקום האלמנט ה-7 פחות הראשון
+    const allItems = track.children;
+    const oneSetWidth = allItems[numOriginal].getBoundingClientRect().left - allItems[0].getBoundingClientRect().left;
+    let pos = 0;
+    const speed = 0.5;
+    function animate(){
+        pos -= speed;
+        if(pos <= -oneSetWidth) pos += oneSetWidth;
+        track.style.transform = 'translateX(' + pos + 'px)';
+        requestAnimationFrame(animate);
+    }
+    animate();
+})();
+</script>
+
+<main id="main-content">
+
+<!-- ABOUT -->
+<section class="section section-parchment" id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-img-wrap sr-right">
+                <div class="about-deco"></div>
+                <img src="images/bread-illustration.png" alt="איור לחמים ומאפים" class="about-illustration" loading="lazy">
+            </div>
+            <div class="about-text sr-left">
+                <span class="section-tag">הסיפור שלנו</span>
+                <h2>לחם שנבחר בקפידה.<br>לחם שמסופק באמינות.</h2>
+                <p><strong>מאפיית לב ארי</strong> מתמחה בשיווק והפצת לחמים ודברי מאפה ברמה גבוהה לבתי עסק. מעל עשור של אספקה מוקפדת ואיכותית לבתי קפה, מסעדות, אולמות אירועים וחברות קייטרינג מובילות.</p>
+                <p>כל לחם עובר תהליך מוקפד של לישה, עיצוב ואפייה בידיים מנוסות — מלחמי מחמצת כבדים ועד בייגלים ייחודיים, באגטים פריכים וחלות מרשימות.</p>
+                <div class="about-features">
+                    <div class="about-feat sr sr-d1">
+                        <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M12 22a3 3 0 0 0 3-3H9a3 3 0 0 0 3 3zm-2-5h4v-2c2.1-.5 4-2.3 4-4.5C18 7.4 15.3 5 12 5S6 7.4 6 10.5c0 2.2 1.9 4 4 4.5v2z"/></svg></div>
+                        <div><h4>עבודת יד</h4><span>הכל מיוצר בהכנה ידנית</span></div>
+                    </div>
+                    <div class="about-feat sr sr-d2">
+                        <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg></div>
+                        <div><h4>פריסה רחבה</h4><span>מגיעים לכל בית עסק</span></div>
+                    </div>
+                    <div class="about-feat sr sr-d3">
+                        <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div>
+                        <div><h4>טרי כל יום</h4><span>אפייה לאורך כל היום</span></div>
+                    </div>
+                    <div class="about-feat sr sr-d4">
+                        <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+                        <div><h4>מגוון עצום</h4><span>+300 סוגי לחמים ודברי מאפה</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DECORATIVE DIVIDER -->
+<div class="divider" aria-hidden="true">
+    <div class="divider-line"></div>
+    <svg viewBox="0 0 60 60"><path d="M30 5 C35 15, 45 20, 55 20 C45 25, 35 35, 30 55 C25 35, 15 25, 5 20 C15 20, 25 15, 30 5Z" fill="currentColor" opacity="0.15"/><path d="M30 15 C33 22, 38 25, 45 25 C38 28, 33 33, 30 45 C27 33, 22 28, 15 25 C22 25, 27 22, 30 15Z" fill="currentColor"/></svg>
+    <div class="divider-line"></div>
+</div>
+
+<!-- WHO WE SERVE -->
+<section class="section section-cream" id="clients">
+    <div class="container">
+        <div class="section-header sr">
+            <span class="section-tag">הלקוחות שלנו</span>
+            <h2 class="section-title">עסקים שלא מתפשרים על איכות</h2>
+            <p class="section-desc">אנו מספקים לחמים ומאפים לבתי עסק שמבינים את החשיבות של חומרי גלם מצוינים ואספקה מדויקת :</p>
+        </div>
+        <div class="niches-grid">
+            <!-- בתי קפה -->
+            <div class="niche-card sr sr-d1">
+                <div class="niche-icon">
+                    <svg viewBox="0 0 80 80"><path d="M15 55 L15 30 C15 25, 20 20, 25 20 L55 20 C60 20, 65 25, 65 30 L65 55" stroke-linecap="round"/><path d="M65 35 C70 35, 75 40, 75 45 C75 50, 70 55, 65 55" stroke-linecap="round"/><line x1="10" y1="55" x2="70" y2="55" stroke-linecap="round"/><path d="M30 15 C30 10, 32 8, 32 5" stroke-linecap="round" opacity="0.4"/><path d="M40 15 C40 8, 42 6, 42 3" stroke-linecap="round" opacity="0.4"/><path d="M50 15 C50 10, 52 8, 52 5" stroke-linecap="round" opacity="0.4"/></svg>
+                </div>
+                <h3>בתי קפה</h3>
+                <p>בייגלים אמריקאיים, לחמוני שפיץ, רוסטיקים וחליות בריוש אישיות — הפריטים המושלמים לתפריט בתי קפה</p>
+            </div>
+            <!-- עגלות קפה -->
+            <div class="niche-card sr sr-d2">
+                <div class="niche-icon">
+                    <svg viewBox="0 0 80 80"><rect x="15" y="25" width="40" height="30" rx="3" stroke-linecap="round"/><line x1="55" y1="35" x2="70" y2="45" stroke-linecap="round"/><circle cx="22" cy="60" r="5"/><circle cx="48" cy="60" r="5"/><path d="M20 25 L20 18 L45 18 L45 25" stroke-linecap="round"/><line x1="30" y1="18" x2="30" y2="12" stroke-linecap="round" opacity="0.4"/></svg>
+                </div>
+                <h3>עגלות קפה</h3>
+                <p>לחמוני פרצל אישיים ולחמניות בעיצוב מושלם לכריכוני ביס - בדיוק לפורמט של עגלת קפה אורבנית</p>
+            </div>
+            <!-- מסעדות -->
+            <div class="niche-card sr sr-d3">
+                <div class="niche-icon">
+                    <svg viewBox="0 0 80 80"><ellipse cx="40" cy="48" rx="28" ry="8" stroke-linecap="round"/><path d="M12 48 L12 45 C12 30, 25 18, 40 18 C55 18, 68 30, 68 45 L68 48" stroke-linecap="round"/><path d="M40 18 L40 10" stroke-linecap="round"/><circle cx="40" cy="8" r="3"/></svg>
+                </div>
+                <h3>מסעדות</h3>
+                <p>לחמי מחמצת, פוקצ'ות, תחתיות לפיצה וג'בטות — לחמים איכותיים שמשדרגים כל ארוחה</p>
+            </div>
+            <!-- אולמות אירועים -->
+            <div class="niche-card sr sr-d4">
+                <div class="niche-icon">
+                    <svg viewBox="0 0 80 80"><path d="M20 60 L20 30 L40 15 L60 30 L60 60" stroke-linecap="round"/><rect x="32" y="42" width="16" height="18" rx="1" stroke-linecap="round"/><path d="M15 60 L65 60" stroke-linecap="round"/><circle cx="40" cy="35" r="3" opacity="0.4"/><path d="M25 30 L25 60" stroke-linecap="round" opacity="0.3"/><path d="M55 30 L55 60" stroke-linecap="round" opacity="0.3"/></svg>
+                </div>
+                <h3>אולמות אירועים</h3>
+                <p>לחמים מיוחדים לקבלת פנים ולמרכז השולחן, חלות כלה ומאפי קוקטייל - לכל חגיגה ואירוע</p>
+            </div>
+            <!-- קייטרינג -->
+            <div class="niche-card sr sr-d5">
+                <div class="niche-icon">
+                    <svg viewBox="0 0 80 80"><ellipse cx="40" cy="50" rx="25" ry="5" stroke-linecap="round"/><path d="M15 50 C15 50, 15 45, 20 40 C28 32, 52 32, 60 40 C65 45, 65 50, 65 50" stroke-linecap="round"/><path d="M38 32 L38 22 C38 20, 40 18, 40 18 C40 18, 42 20, 42 22 L42 32" stroke-linecap="round" opacity="0.5"/><line x1="15" y1="55" x2="65" y2="55" stroke-linecap="round"/></svg>
+                </div>
+                <h3>חברות קייטרינג</h3>
+                <p>לחמים המותאמים לאירועים גדולים, מגשי אירוח ומטבחים יצרניים - מותאם לצרכים של חברות קייטרינג מקצועיות</p>
+            </div>
+            <!-- שפים פרטיים -->
+            <div class="niche-card sr sr-d1">
+                <div class="niche-icon">
+                    <svg viewBox="0 0 80 80"><path d="M25 55 L25 40 C25 30, 30 22, 40 20 C50 22, 55 30, 55 40 L55 55" stroke-linecap="round"/><path d="M40 20 C40 20, 35 15, 35 10 C35 5, 40 3, 40 3 C40 3, 45 5, 45 10 C45 15, 40 20, 40 20" stroke-linecap="round"/><line x1="20" y1="55" x2="60" y2="55" stroke-linecap="round"/><line x1="30" y1="45" x2="50" y2="45" stroke-linecap="round" opacity="0.3"/></svg>
+                </div>
+                <h3>שפים פרטיים</h3>
+                <p>מוצרי בוטיק באיכות גבוהה לשפים שמחפשים את הבסיס המושלם לכל מנה</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section section-parchment" id="products">
+    <div class="container">
+        <div class="section-header sr">
+            <span class="section-tag">הקטלוג שלנו</span>
+            <h2 class="section-title">לחמים שמדברים בעד עצמם</h2>
+            <p class="section-desc">מלחמי מחמצת עשירים וכבדים, דרך לחמי בוטיק ועד למוצרי קוקטייל אישיים</p>
+        </div>
+
+        <div class="category-cards sr">
+            <button class="cat-card" data-category="sourdough" aria-label="פתח קטגוריית לחמי מחמצת">
+                <div class="cat-card-inner">
+                    <div class="cat-front"><h3>לחמי מחמצת</h3></div>
+                    <div class="cat-back"><img src="images/cat-sourdough.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                </div>
+            </button>
+            <button class="cat-card" data-category="challah" aria-label="פתח קטגוריית חלות ושמיניות">
+                <div class="cat-card-inner">
+                    <div class="cat-front"><h3>חלות ושמיניות</h3></div>
+                    <div class="cat-back"><img src="images/cat-challah.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                </div>
+            </button>
+            <button class="cat-card" data-category="bagel" aria-label="פתח קטגוריית בייגלים ולחמניות">
+                <div class="cat-card-inner">
+                    <div class="cat-front"><h3>בייגלים ולחמניות</h3></div>
+                    <div class="cat-back"><img src="images/cat-bagel.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                </div>
+            </button>
+            <button class="cat-card" data-category="baguette" aria-label="פתח קטגוריית באגטים ופיתות">
+                <div class="cat-card-inner">
+                    <div class="cat-front"><h3>באגטים ופיתות</h3></div>
+                    <div class="cat-back"><img src="images/cat-baguette.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                </div>
+            </button>
+            <button class="cat-card" data-category="flatbread" aria-label="פתח קטגוריית פרנות ופוקצ'ות">
+                <div class="cat-card-inner">
+                    <div class="cat-front"><h3>פרנות ופוקצ'ות</h3></div>
+                    <div class="cat-back"><img src="images/cat-flatbread.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                </div>
+            </button>
+            <button class="cat-card" data-category="boureka" aria-label="פתח קטגוריית בורקסים ומאפים מתוקים">
+                <div class="cat-card-inner">
+                    <div class="cat-front"><h3>בורקסים ומאפים מתוקים</h3></div>
+                    <div class="cat-back"><img src="images/cat-boureka.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                </div>
+            </button>
+        </div>
+
+        <div class="products-grid">
+            <div class="p-card sr" data-category="bagel">
+                <img src="images/בייגל אמריקאי.png" alt="בייגל אמריקאי" loading="lazy" width="600" height="400">
+                <span class="p-badge">הנמכר ביותר</span>
+                <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">בייגל אמריקאי</h3><p class="p-desc">בייגל רך בסגנון ניו-יורקי</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="bagel">
+                <img src="images/לחמניית פרצעל.png" alt="לחמניית פרצל" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמון פרצל</h3><p class="p-desc">פרצל קלאסי מרשים ואיכותי</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="flatbread">
+                <img src="images/פרנה ופוקצה.png" alt="פרנה ופוקצ'ה" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">פרנות ופוקצ'ות</span><h3 class="p-name">פרנות ופוקצ'ות</h3><p class="p-desc">במגוון גדלים, למילוי או טופינג</p></div>
+            </div>
+            <!-- לחמי מחמצת -->
+            <div class="p-card sr" data-category="sourdough">
+                <img src="images/לחם מחמצת 2 קילו.png" alt="לחם מחמצת 2 קילו" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">לחם מחמצת 2 ק"ג</h3><p class="p-desc">קראסטי מבחוץ ורך מבפנים - המושלם לכריכי בוקר</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="sourdough">
+                <img src="images/לחם מחמצת דגנים.png" alt="לחם מחמצת דגנים" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">מחמצת דגנים</h3><p class="p-desc">לחם בריא ועשיר בדגנים מלאים</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="sourdough">
+                <img src="images/לחם מחמצת כוסמין.png" alt="לחם מחמצת כוסמין" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">מחמצת כוסמין</h3><p class="p-desc">טעם עמוק ומרקם מיוחד</p></div>
+            </div>
+            <div class="p-card sr sr-d3" data-category="sourdough">
+                <img src="images/לחם כוסמין חלק בתבנית.png" alt="לחם כוסמין חלק בתבנית" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">כוסמין בתבנית</h3><p class="p-desc">לחם כוסמין חלק ואחיד — מושלם לפריסה</p></div>
+            </div>
+            <div class="p-card sr" data-category="sourdough">
+                <img src="images/לחם שיפון חמניה.png" alt="לחם שיפון חמניה" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">שיפון חמנייה</h3><p class="p-desc">לחם שיפון עם גרעיני חמנייה</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="sourdough">
+                <img src="images/גבטות מחמצת.png" alt="ג'בטות מחמצת" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">ג'בטות מחמצת</h3><p class="p-desc">ג'בטות טריות במגוון סוגים</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="sourdough">
+                <img src="images/גבטינות.jpg" alt="ג'בטינות" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">ג'בטינות מחמצת</h3><p class="p-desc">ג'בטינות קטנות ואישיות</p></div>
+            </div>
+
+            <!-- חלות ושמיניות -->
+            <div class="p-card sr" data-category="challah">
+                <img src="images/חלת פרח רגילה.png" alt="חלת פרח 7 כדורים" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חלת פרח 7 כדורים</h3><p class="p-desc">חלת בוטיק מושלמת לאירוח משפחתי</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="challah">
+                <img src="images/חלת פרח גדולה.png" alt="חלת פרח 12 כדורים" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חלת פרח 12 כדורים</h3><p class="p-desc">חלה מרשימה לאירועים מיוחדים</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="challah">
+                <img src="images/חלייה.png" alt="חלייה" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חליית בריוש בתבנית</h3><p class="p-desc">הבחירה המושלמת לכריכים בשריים</p></div>
+            </div>
+            <div class="p-card sr sr-d3" data-category="challah">
+                <img src="images/חליית בריוש קטנה בתבנית.png" alt="חליית בריוש קטנה" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חליית בריוש קטנה בתבנית</h3><p class="p-desc">בריוש עדין בתבנית</p></div>
+            </div>
+            <div class="p-card sr" data-category="challah">
+                <img src="images/שמיניה מתוקה.png" alt="שמיניה מתוקה" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">שמיניות</span><h3 class="p-name">שמיניה מתוקה</h3><p class="p-desc">שמיניית בריוש טבעונית עדינה שנמסה בפה</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="challah">
+                <img src="images/חלת כלה.png" alt="חלת כלה" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חלת כלה</h3><p class="p-desc">חלה חגיגית ומרשימה לאירועים מיוחדים</p></div>
+            </div>
+
+            <!-- בייגלים ולחמניות -->
+            <div class="p-card sr" data-category="bagel">
+                <img src="images/בייגל ירושלמי.png" alt="בייגל ירושלמי" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">בייגל ירושלמי</h3><p class="p-desc">בייגל שומשום מסורתי</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="bagel">
+                <img src="images/בייגל ביס.jpeg" alt="בייגל ביס" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">בייגל ביס</h3><p class="p-desc">בייגלים קטנים ופרקטיים</p></div>
+            </div>
+            <div class="p-card sr sr-d3" data-category="bagel">
+                <img src="images/בייגל פרצעל משקפיים.png" alt="בייגל פרצל משקפיים" loading="lazy" width="600" height="400">
+                <span class="p-badge">חדש!</span>
+                <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">פרצל משקפיים</h3><p class="p-desc">בייגל פרצל בעיצוב ייחודי</p></div>
+            </div>
+            <div class="p-card sr" data-category="bagel">
+                <img src="images/לחמניות המבורגר.png" alt="לחמניות המבורגר" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמניות המבורגר</h3><p class="p-desc">רכות ואווריריות - לביס המושלם</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="bagel">
+                <img src="images/לחמניות ביס קטנות.png" alt="לחמניות ביס קטנות" loading="lazy" width="600" height="400">
+                <span class="p-badge">מומלץ</span>
+                <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמניות ביס</h3><p class="p-desc">לחמניות מיני — מושלמות לאירוח</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="bagel">
+                <img src="images/לחמניות ביס פרצל.png" alt="לחמניות ביס פרצל" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">ביס פרצל</h3><p class="p-desc">לחמניות פרצל מיוחדות</p></div>
+            </div>
+            <div class="p-card sr" data-category="bagel">
+                <img src="images/לחמון ביס מתוק.png" alt="לחמון ביס מתוק" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמון 3 ביס מתוק</h3><p class="p-desc">לחמון מושלם לצד ארוחת הבוקר או השקשוקה</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="bagel">
+                <img src="images/אצבע מתוק.png" alt="אצבע מתוק" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">אצבע מתוק</h3><p class="p-desc">לחמניית אצבע מתוקה ועדינה</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="bagel">
+                <img src="images/פלוט דגנים.png" alt="פלוט דגנים" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">פלוט דגנים</h3><p class="p-desc">פלוט עשיר בדגנים מלאים</p></div>
+            </div>
+
+            <!-- באגטים ופיתות -->
+            <div class="p-card sr sr-d1" data-category="baguette">
+                <img src="images/באגטים 2.png" alt="באגטים" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">באגטים</span><h3 class="p-name">באגטים</h3><p class="p-desc">באגטים טריים — פריכים מבחוץ, רכים מבפנים</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="baguette">
+                <img src="images/ביס בגט.png" alt="ביס באגט" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">באגטים</span><h3 class="p-name">ביס באגט</h3><p class="p-desc">באגט מיני — נוח ופרקטי</p></div>
+            </div>
+            <div class="p-card sr" data-category="baguette">
+                <img src="images/פיתה אנגל.png" alt="פיתה אנגלית" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">פיתות</span><h3 class="p-name">פיתה ענן</h3><p class="p-desc">פיתה בשרנית שמחזיקה כל מנה</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="baguette">
+                <img src="images/פיה טוסט.png" alt="פיתה טוסט" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">פיתות</span><h3 class="p-name">פיתה טוסט</h3><p class="p-desc">בייגל טוסט מושלם לטוסטים</p></div>
+            </div>
+
+            <!-- פרנות ופוקצ'ות -->
+            <div class="p-card sr" data-category="flatbread">
+                <img src="images/תחתית לפיצה.png" alt="תחתית לפיצה" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">פרנות ופוקצ'ות</span><h3 class="p-name">תחתיות לפיצה</h3><p class="p-desc">בעבודת יד מסורתית</p></div>
+            </div>
+
+            <!-- בורקסים ומאפים מתוקים -->
+            <div class="p-card sr" data-category="boureka">
+                <img src="images/בורקס נחש 1 קילו.png" alt="בורקס נחש 1 קילו" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">בורקסים</span><h3 class="p-name">בורקס נחש 1 ק"ג</h3><p class="p-desc">בורקס גדול במילויים מגוונים</p></div>
+            </div>
+            <div class="p-card sr sr-d1" data-category="boureka">
+                <img src="images/מאפים.png" alt="מגוון מאפים" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">מאפים</span><h3 class="p-name">מגוון מאפים</h3><p class="p-desc">מבחר מאפים מלוחים ומתוקים</p></div>
+            </div>
+            <div class="p-card sr sr-d2" data-category="boureka">
+                <img src="images/דונאטס.png" alt="דונאטס" loading="lazy" width="600" height="400">
+                <div class="p-overlay"><span class="p-label">מאפים מתוקים</span><h3 class="p-name">מיני דונאטס</h3><p class="p-desc">דונאטסים צבעוניים בטעמים מפתיעים</p></div>
+            </div>
+        </div>
+
+        <div class="products-promo-row sr">
+            <div class="promo-card-elegant">
+                <div class="promo-logo-bg" aria-hidden="true">
+                    <img src="images/logo.jpeg" alt="">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-plus">+</span>
+                    <h3>ועוד למעלה מ-300 מוצרים איכותיים</h3>
+                    <p>בשלל קטגוריות מובילות</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PARALLAX BANNER -->
+<div class="parallax-section">
+    <div class="parallax-bg" id="parallaxBg" style="background-image:url('images/לחם כוסמין חלק בתבנית.png')"></div>
+    <div class="parallax-content sr">
+        <h2><span>מאחורי כל מנה מוצלחת</span><span>יש לחם נכון</span></h2>
+        <p>ספרו לנו על בית העסק שלכם ונתאם עבורכם פגישה אישית עם מגוון דוגמאות</p>
+        <a href="tel:1800209999" class="btn btn-gold">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            לקבלת מחירון עדכני
+        </a>
+    </div>
+</div>
+
+<!-- STATS REMOVED -->
+
+<!-- CONTACT -->
+<section class="section section-parchment" id="contact">
+    <div class="container">
+        <div class="section-header sr">
+            <span class="section-tag">צרו קשר</span>
+            <h2 class="section-title">נשמח לשמוע מכם</h2>
+            <p class="section-desc">לקבלת מחירון, דוגמאות או שיחת ייעוץ — אנחנו כאן בשבילכם</p>
+        </div>
+        <div class="contact-layout">
+            <div class="contact-cards">
+                <div class="c-card sr">
+                    <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
+                    <h4>טלפון</h4>
+                    <p><a href="tel:1800209999">1-800-20-99-99</a></p>
+                </div>
+                <div class="c-card sr sr-d2">
+                    <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div>
+                    <h4>שעות פעילות</h4>
+                    <p>ימים א'-ה' 08:00-17:00</p>
+                    <p class="sub">שישי 08:00-12:00</p>
+                </div>
+                <div class="c-card sr sr-d3">
+                    <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div>
+                    <h4>אינסטגרם</h4>
+                    <p><a href="https://www.instagram.com/lev_ari_group/" target="_blank" rel="noopener">lev_ari_group@</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>מוכנים לשדרג את בית העסק שלכם?</h2>
+    <p>דברו איתנו ונתאים עבורכם את הלחמים המושלמים</p>
+    <a href="tel:1800209999" class="btn btn-gold" style="position:relative;white-space:nowrap;flex-wrap:nowrap;">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        <span style="white-space:nowrap;">התקשרו עכשיו :&nbsp;<span dir="ltr" style="display:inline-block;unicode-bidi:isolate;">1-800-20-99-99</span></span>
+    </a>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <img src="images/logo.jpeg" alt="מאפיית לב ארי" width="60" height="60" loading="lazy">
+            <p>מאפיית לב ארי — כבר למעלה מ־ 10 שנים מספקים לחמים ומאפים איכותיים לבתי עסק בכל הארץ.</p>
+        </div>
+        <div class="footer-col">
+            <h4>ניווט</h4>
+            <ul>
+                <li><a href="#home">ראשי</a></li>
+                <li><a href="#about">מי אנחנו</a></li>
+                <li><a href="#clients">הלקוחות שלנו</a></li>
+                <li><a href="#products">הלחמים</a></li>
+                <li><a href="#contact">צור קשר</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>קטגוריות</h4>
+            <ul>
+                <li><a href="#products">לחמי מחמצת</a></li>
+                <li><a href="#products">חלות ושמיניות</a></li>
+                <li><a href="#products">בייגלים ולחמניות</a></li>
+                <li><a href="#products">באגטים ופיתות</a></li>
+                <li><a href="#products">בורקסים ומאפים</a></li>
+                <li><a href="#products">מתוקים</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>עקבו אחרינו</h4>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/lev_ari_group/" target="_blank" rel="noopener" aria-label="אינסטגרם">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 מאפיית לב ארי | LEV ARI GROUP. כל הזכויות שמורות.</p>
+        <div class="footer-bottom-links">
+            <a href="accessibility.html">הצהרת נגישות</a>
+            <a href="privacy.html">מדיניות פרטיות</a>
+            <a href="terms.html">תנאי שימוש</a>
+        </div>
+    </div>
+</footer>
+
+<!-- CATEGORY MODAL -->
+<div class="cat-modal" id="catModal" role="dialog" aria-modal="true" aria-labelledby="catModalTitle" hidden>
+    <div class="cat-modal-dialog">
+        <div class="cat-modal-header">
+            <div class="cat-modal-title" id="catModalTitle"><span data-title>קטגוריה</span><span class="cat-modal-count" data-count></span></div>
+            <button class="cat-modal-close" aria-label="סגור" id="catModalClose">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+            </button>
+        </div>
+        <div class="cat-modal-body">
+            <div class="cat-modal-grid" id="catModalGrid"></div>
+        </div>
+    </div>
+</div>
+
+<!-- INSTAGRAM FLOAT -->
+<a href="https://www.instagram.com/lev_ari_group/" target="_blank" rel="noopener" class="instagram-float" aria-label="עקבו אחרינו באינסטגרם">
+    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+</a>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/972549275592?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F%20%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F" target="_blank" rel="noopener" class="whatsapp-float" aria-label="שלחו הודעה בוואטסאפ">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+(function() {
+    // PRELOADER
+    window.addEventListener('load', () => {
+        setTimeout(() => document.getElementById('preloader').classList.add('hidden'), 700);
+    });
+
+    // CUSTOM CURSOR (mini logo)
+    const cursor = document.getElementById('cursor');
+    if (window.matchMedia('(pointer: fine)').matches) {
+        document.addEventListener('mousemove', e => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            cursor.style.opacity = '0.55';
+        });
+        document.querySelectorAll('a, button, .p-card, .niche-card, .cat-card').forEach(el => {
+            el.addEventListener('mouseenter', () => { cursor.style.transform = 'translate(-50%,-50%) scale(1.55)'; cursor.style.opacity = '0.85'; });
+            el.addEventListener('mouseleave', () => { cursor.style.transform = 'translate(-50%,-50%) scale(1)'; cursor.style.opacity = '0.55'; });
+        });
+    } else {
+        cursor.style.display = 'none';
+    }
+
+    // NAVBAR
+    const navbar = document.getElementById('navbar');
+    const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 60);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // MOBILE MENU
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+        const isActive = hamburger.classList.toggle('active');
+        mobileMenu.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', isActive);
+        document.body.style.overflow = isActive ? 'hidden' : '';
+    });
+    window.closeMobile = function() {
+        hamburger.classList.remove('active');
+        mobileMenu.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+    };
+
+    // SCROLL REVEAL
+    const srEls = document.querySelectorAll('.sr, .sr-left, .sr-right');
+    const srObs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); srObs.unobserve(e.target); } });
+    }, { threshold: 0.05 });
+    srEls.forEach(el => srObs.observe(el));
+    setTimeout(() => srEls.forEach(el => { if (!el.classList.contains('in')) el.classList.add('in'); }), 3500);
+
+
+    // BREAD CRUMBS PARTICLES on hero image hover
+    (function(){
+        const heroImg = document.querySelector('.hero-image-side');
+        if (!heroImg || !window.matchMedia('(pointer: fine)').matches) return;
+        const palette = ['#8B6F4E', '#6B4A2E', '#5C3D1F', '#A0805E', '#7A5C3A', '#3D2817'];
+        let lastSpawn = 0;
+        heroImg.addEventListener('mousemove', (e) => {
+            const now = performance.now();
+            if (now - lastSpawn < 55) return;
+            lastSpawn = now;
+            const num = 2 + Math.floor(Math.random() * 3);
+            for (let i = 0; i < num; i++) {
+                const c = document.createElement('div');
+                c.className = 'crumb';
+                const size = 3 + Math.random() * 5;
+                c.style.width = c.style.height = size + 'px';
+                c.style.left = (e.clientX - size/2 + (Math.random()-0.5)*16) + 'px';
+                c.style.top  = (e.clientY - size/2 + (Math.random()-0.5)*16) + 'px';
+                c.style.background = palette[Math.floor(Math.random()*palette.length)];
+                c.style.boxShadow = '0 1px 2px rgba(60,40,20,0.35)';
+                const dx = (Math.random() - 0.5) * 90;
+                const dy = 25 + Math.random() * 70;
+                const rot = (Math.random() - 0.5) * 540;
+                const dur = 700 + Math.random() * 600;
+                c.style.setProperty('--dx', dx + 'px');
+                c.style.setProperty('--dy', dy + 'px');
+                c.style.setProperty('--rot', rot + 'deg');
+                c.style.animation = `crumbFall ${dur}ms cubic-bezier(.3,.6,.4,1) forwards`;
+                document.body.appendChild(c);
+                setTimeout(() => c.remove(), dur + 50);
+            }
+        }, { passive: true });
+    })();
+
+    // NICHE CARDS - 3D TILT PARALLAX
+    (function(){
+        if (!window.matchMedia('(pointer: fine)').matches) return;
+        document.querySelectorAll('.niche-card').forEach(card => {
+            let raf = null;
+            card.addEventListener('mouseenter', () => card.classList.add('tilting'));
+            card.addEventListener('mousemove', (e) => {
+                if (raf) return;
+                raf = requestAnimationFrame(() => {
+                    const r = card.getBoundingClientRect();
+                    const cx = (e.clientX - r.left) / r.width - 0.5;
+                    const cy = (e.clientY - r.top) / r.height - 0.5;
+                    card.style.setProperty('--rx', (cx * 12).toFixed(2) + 'deg');
+                    card.style.setProperty('--ry', (-cy * 12).toFixed(2) + 'deg');
+                    card.style.setProperty('--mx', (cx * 14).toFixed(1) + 'px');
+                    card.style.setProperty('--my', (cy * 10).toFixed(1) + 'px');
+                    raf = null;
+                });
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('tilting');
+                card.style.setProperty('--rx', '0deg');
+                card.style.setProperty('--ry', '0deg');
+                card.style.setProperty('--mx', '0px');
+                card.style.setProperty('--my', '0px');
+            });
+        });
+    })();
+
+    // PARALLAX
+    const pBg = document.getElementById('parallaxBg');
+    if (pBg && window.matchMedia('(pointer: fine)').matches) {
+        window.addEventListener('scroll', () => {
+            const r = pBg.parentElement.getBoundingClientRect();
+            if (r.bottom > 0 && r.top < window.innerHeight) {
+                const p = (window.innerHeight - r.top) / (window.innerHeight + r.height);
+                pBg.style.transform = 'translateY(' + ((p - 0.5) * 60) + 'px)';
+            }
+        }, { passive: true });
+    }
+
+    // CATEGORY MODAL
+    const allProductCards = Array.from(document.querySelectorAll('.products-grid .p-card[data-category]'));
+    const catLabels = {
+        sourdough: 'לחמי מחמצת',
+        challah: 'חלות ושמיניות',
+        bagel: 'בייגלים ולחמניות',
+        baguette: 'באגטים ופיתות',
+        flatbread: "פרנות ופוקצ'ות",
+        boureka: 'בורקסים ומאפים מתוקים'
+    };
+    const modal = document.getElementById('catModal');
+    const modalGrid = document.getElementById('catModalGrid');
+    const modalTitle = modal.querySelector('[data-title]');
+    const modalCount = modal.querySelector('[data-count]');
+    const modalClose = document.getElementById('catModalClose');
+    function openCategory(cat) {
+        const products = allProductCards.filter(p => p.dataset.category === cat);
+        modalTitle.textContent = catLabels[cat] || 'קטגוריה';
+        modalCount.textContent = products.length + ' מוצרים';
+        modalGrid.innerHTML = '';
+        if (products.length === 0) {
+            modalGrid.innerHTML = '<div class="cat-modal-empty">אין מוצרים להצגה</div>';
+        } else {
+            products.forEach(p => {
+                const clone = p.cloneNode(true);
+                clone.classList.remove('hidden-card');
+                modalGrid.appendChild(clone);
+            });
+        }
+        modal.hidden = false;
+        requestAnimationFrame(() => modal.classList.add('open'));
+        document.body.style.overflow = 'hidden';
+    }
+    function closeCategory() {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+        setTimeout(() => { modal.hidden = true; modalGrid.innerHTML = ''; }, 380);
+    }
+    const isTouchOnly = window.matchMedia('(hover: none)').matches;
+    document.querySelectorAll('.cat-card').forEach(card => {
+        card.addEventListener('click', (e) => {
+            // Touch-only devices: single click → open modal directly (image is always shown)
+            if (isTouchOnly) {
+                openCategory(card.dataset.category);
+                return;
+            }
+            openCategory(card.dataset.category);
+        });
+    });
+    // Close any flipped card when tapping outside (mobile)
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.cat-card')) {
+            document.querySelectorAll('.cat-card.flipped').forEach(c => c.classList.remove('flipped'));
+        }
+    });
+    modalClose.addEventListener('click', closeCategory);
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeCategory();
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('open')) closeCategory();
+    });
+    // Touch device support: tap to flip, second tap to open
+    if (window.matchMedia('(hover: none)').matches) {
+        document.querySelectorAll('.cat-card').forEach(c => c.classList.add('touch-device'));
+    }
+
+    // COUNTER
+    const cObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const el = entry.target, target = parseInt(el.dataset.target);
+                const dur = 2000, start = performance.now();
+                const ease = t => 1 - Math.pow(1 - t, 4);
+                function tick(now) {
+                    const p = Math.min((now - start) / dur, 1);
+                    el.textContent = Math.floor(ease(p) * target).toLocaleString();
+                    if (p < 1) requestAnimationFrame(tick);
+                    else el.textContent = target.toLocaleString() + '+';
+                }
+                requestAnimationFrame(tick);
+                cObs.unobserve(el);
+            }
+        });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.stat-num').forEach(el => cObs.observe(el));
+
+    // SMOOTH SCROLL WITH OFFSET
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+            const t = document.querySelector(a.getAttribute('href'));
+            if (t) {
+                e.preventDefault();
+                window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - navbar.offsetHeight, behavior: 'smooth' });
+            }
+        });
+    });
+
+    // ACCESSIBILITY TOOLBAR
+    let fontLevel = 0;
+    document.getElementById('fontUp').addEventListener('click', () => {
+        fontLevel = Math.min(fontLevel + 1, 2);
+        document.documentElement.classList.remove('font-large', 'font-xlarge');
+        if (fontLevel === 1) document.documentElement.classList.add('font-large');
+        if (fontLevel === 2) document.documentElement.classList.add('font-xlarge');
+    });
+    document.getElementById('fontDown').addEventListener('click', () => {
+        fontLevel = Math.max(fontLevel - 1, 0);
+        document.documentElement.classList.remove('font-large', 'font-xlarge');
+        if (fontLevel === 1) document.documentElement.classList.add('font-large');
+    });
+    document.getElementById('contrastToggle').addEventListener('click', () => {
+        document.documentElement.classList.toggle('high-contrast');
+    });
+    document.getElementById('a11yOpen').addEventListener('click', () => {
+        window.location.href = 'accessibility.html';
+    });
+})();
+</script>
+</body>
+</html>
