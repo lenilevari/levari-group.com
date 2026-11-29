@@ -639,11 +639,6 @@ html.high-contrast { filter: contrast(1.4); }
     font-family: 'Rubik', sans-serif; font-size: 1.6rem; font-weight: 800;
     color: var(--olive); letter-spacing: 1px;
 }
-.cat-modal-title .cat-modal-count {
-    font-size: 0.85rem; font-weight: 500; color: var(--olive-light);
-    margin-right: 0.8rem; background: rgba(184,134,11,0.12);
-    padding: 4px 12px; border-radius: 20px;
-}
 .cat-modal-close {
     width: 42px; height: 42px; border-radius: 50%; border: none;
     background: rgba(61,61,51,0.08); color: var(--olive);
@@ -1587,7 +1582,7 @@ html.high-contrast { filter: contrast(1.4); }
 <div class="cat-modal" id="catModal" role="dialog" aria-modal="true" aria-labelledby="catModalTitle" hidden>
     <div class="cat-modal-dialog">
         <div class="cat-modal-header">
-            <div class="cat-modal-title" id="catModalTitle"><span data-title>קטגוריה</span><span class="cat-modal-count" data-count></span></div>
+            <div class="cat-modal-title" id="catModalTitle"><span data-title>קטגוריה</span></div>
             <button class="cat-modal-close" aria-label="סגור" id="catModalClose">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
             </button>
@@ -1750,12 +1745,10 @@ html.high-contrast { filter: contrast(1.4); }
     const modal = document.getElementById('catModal');
     const modalGrid = document.getElementById('catModalGrid');
     const modalTitle = modal.querySelector('[data-title]');
-    const modalCount = modal.querySelector('[data-count]');
     const modalClose = document.getElementById('catModalClose');
     function openCategory(cat) {
         const products = allProductCards.filter(p => p.dataset.category === cat);
         modalTitle.textContent = catLabels[cat] || 'קטגוריה';
-        modalCount.textContent = products.length + ' מוצרים';
         modalGrid.innerHTML = '';
         if (products.length === 0) {
             modalGrid.innerHTML = '<div class="cat-modal-empty">אין מוצרים להצגה</div>';
