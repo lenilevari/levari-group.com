@@ -699,15 +699,18 @@ html.high-contrast { filter: contrast(1.4); }
 }
 .p-card {
     position: relative; border-radius: var(--radius); overflow: hidden;
-    height: 340px; cursor: pointer; transition: var(--transition);
+    aspect-ratio: 4 / 5; height: auto;
+    background: #F5EFDE;
+    cursor: pointer; transition: var(--transition);
 }
 .p-card.hidden-card { display: none; }
 .p-card img {
     width: 100%; height: 100%; object-fit: cover;
-    object-position: center 20%;
-    transition: transform 1s ease, filter 0.5s ease;
+    object-position: center;
+    background: #F5EFDE;
+    transition: filter 0.5s ease;
 }
-.p-card:hover img { transform: scale(1.08); filter: brightness(0.8); }
+.p-card:hover img { filter: brightness(0.92); }
 .p-card .p-overlay {
     position: absolute; inset: 0; display: flex;
     flex-direction: column; justify-content: flex-end; padding: 24px;
@@ -1005,7 +1008,7 @@ html.high-contrast { filter: contrast(1.4); }
     .niches-grid { grid-template-columns: 1fr; gap: 16px; }
     .niche-card { padding: 28px 20px; }
     .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .p-card { height: 280px; }
+    .p-card { height: auto; }
     .p-card .p-overlay { opacity: 1 !important; }
     .p-card .p-label, .p-card .p-desc { opacity: 1 !important; transform: none !important; }
     .stats-grid { grid-template-columns: 1fr 1fr; }
@@ -1031,7 +1034,7 @@ html.high-contrast { filter: contrast(1.4); }
 }
 @media (max-width: 480px) {
     .products-grid { grid-template-columns: 1fr; }
-    .p-card { height: 320px; }
+    .p-card { height: auto; }
     .contact-cards { grid-template-columns: 1fr; }
     .about-features { grid-template-columns: 1fr; }
     .hero-title { font-size: 2.5rem; }
@@ -1313,149 +1316,149 @@ html.high-contrast { filter: contrast(1.4); }
 
         <div class="products-grid">
             <div class="p-card sr" data-category="bagel">
-                <img src="images/בייגל אמריקאי.png" alt="בייגל אמריקאי" loading="lazy" width="600" height="400">
+                <img src="images/opt/בייגל אמריקאי.jpg" alt="בייגל אמריקאי" loading="lazy" width="800" height="1000">
                 <span class="p-badge">הנמכר ביותר</span>
                 <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">בייגל אמריקאי</h3><p class="p-desc">בייגל רך בסגנון ניו-יורקי</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="bagel">
-                <img src="images/לחמניית פרצעל.png" alt="לחמניית פרצל" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחמניית פרצעל.jpg" alt="לחמניית פרצל" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמון פרצל</h3><p class="p-desc">פרצל קלאסי מרשים ואיכותי</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="flatbread">
-                <img src="images/פרנה ופוקצה.png" alt="פרנה ופוקצ'ה" loading="lazy" width="600" height="400">
+                <img src="images/opt/פרנה ופוקצה.jpg" alt="פרנה ופוקצ'ה" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">פרנות ופוקצ'ות</span><h3 class="p-name">פרנות ופוקצ'ות</h3><p class="p-desc">במגוון גדלים, למילוי או טופינג</p></div>
             </div>
             <!-- לחמי מחמצת -->
             <div class="p-card sr" data-category="sourdough">
-                <img src="images/לחם מחמצת 2 קילו.png" alt="לחם מחמצת 2 קילו" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחם מחמצת 2 קילו.jpg" alt="לחם מחמצת 2 קילו" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">לחם מחמצת 2 ק"ג</h3><p class="p-desc">קראסטי מבחוץ ורך מבפנים - המושלם לכריכי בוקר</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="sourdough">
-                <img src="images/לחם מחמצת דגנים.png" alt="לחם מחמצת דגנים" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחם מחמצת דגנים.jpg" alt="לחם מחמצת דגנים" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">מחמצת דגנים</h3><p class="p-desc">לחם בריא ועשיר בדגנים מלאים</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="sourdough">
-                <img src="images/לחם מחמצת כוסמין.png" alt="לחם מחמצת כוסמין" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחם מחמצת כוסמין.jpg" alt="לחם מחמצת כוסמין" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">מחמצת כוסמין</h3><p class="p-desc">טעם עמוק ומרקם מיוחד</p></div>
             </div>
             <div class="p-card sr sr-d3" data-category="sourdough">
-                <img src="images/לחם כוסמין חלק בתבנית.png" alt="לחם כוסמין חלק בתבנית" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחם כוסמין חלק בתבנית.jpg" alt="לחם כוסמין חלק בתבנית" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">כוסמין בתבנית</h3><p class="p-desc">לחם כוסמין חלק ואחיד — מושלם לפריסה</p></div>
             </div>
             <div class="p-card sr" data-category="sourdough">
-                <img src="images/לחם שיפון חמניה.png" alt="לחם שיפון חמניה" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחם שיפון חמניה.jpg" alt="לחם שיפון חמניה" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">שיפון חמנייה</h3><p class="p-desc">לחם שיפון עם גרעיני חמנייה</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="sourdough">
-                <img src="images/גבטות מחמצת.png" alt="ג'בטות מחמצת" loading="lazy" width="600" height="400">
+                <img src="images/opt/גבטות מחמצת.jpg" alt="ג'בטות מחמצת" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">ג'בטות מחמצת</h3><p class="p-desc">ג'בטות טריות במגוון סוגים</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="sourdough">
-                <img src="images/גבטינות.jpg" alt="ג'בטינות" loading="lazy" width="600" height="400">
+                <img src="images/opt/גבטינות.jpg" alt="ג'בטינות" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמי מחמצת</span><h3 class="p-name">ג'בטינות מחמצת</h3><p class="p-desc">ג'בטינות קטנות ואישיות</p></div>
             </div>
 
             <!-- חלות ושמיניות -->
             <div class="p-card sr" data-category="challah">
-                <img src="images/חלת פרח רגילה.png" alt="חלת פרח 7 כדורים" loading="lazy" width="600" height="400">
+                <img src="images/opt/חלת פרח רגילה.jpg" alt="חלת פרח 7 כדורים" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חלת פרח 7 כדורים</h3><p class="p-desc">חלת בוטיק מושלמת לאירוח משפחתי</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="challah">
-                <img src="images/חלת פרח גדולה.png" alt="חלת פרח 12 כדורים" loading="lazy" width="600" height="400">
+                <img src="images/opt/חלת פרח גדולה.jpg" alt="חלת פרח 12 כדורים" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חלת פרח 12 כדורים</h3><p class="p-desc">חלה מרשימה לאירועים מיוחדים</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="challah">
-                <img src="images/חלייה.png" alt="חלייה" loading="lazy" width="600" height="400">
+                <img src="images/opt/חלייה.jpg" alt="חלייה" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חליית בריוש בתבנית</h3><p class="p-desc">הבחירה המושלמת לכריכים בשריים</p></div>
             </div>
             <div class="p-card sr sr-d3" data-category="challah">
-                <img src="images/חליית בריוש קטנה בתבנית.png" alt="חליית בריוש קטנה" loading="lazy" width="600" height="400">
+                <img src="images/opt/חליית בריוש קטנה בתבנית.jpg" alt="חליית בריוש קטנה" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חליית בריוש קטנה בתבנית</h3><p class="p-desc">בריוש עדין בתבנית</p></div>
             </div>
             <div class="p-card sr" data-category="challah">
-                <img src="images/שמנייה מתוקה.png" alt="שמיניה מתוקה" loading="lazy" width="600" height="400">
+                <img src="images/opt/שמנייה מתוקה.jpg" alt="שמיניה מתוקה" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">שמיניות</span><h3 class="p-name">שמיניה מתוקה</h3><p class="p-desc">שמיניית בריוש טבעונית עדינה שנמסה בפה</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="challah">
-                <img src="images/חלת כלה.png" alt="חלת כלה" loading="lazy" width="600" height="400">
+                <img src="images/opt/חלת כלה.jpg" alt="חלת כלה" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">חלות</span><h3 class="p-name">חלת כלה</h3><p class="p-desc">חלה חגיגית ומרשימה לאירועים מיוחדים</p></div>
             </div>
 
             <!-- בייגלים ולחמניות -->
             <div class="p-card sr" data-category="bagel">
-                <img src="images/בייגל ירושלמי.png" alt="בייגל ירושלמי" loading="lazy" width="600" height="400">
+                <img src="images/opt/בייגל ירושלמי.jpg" alt="בייגל ירושלמי" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">בייגל ירושלמי</h3><p class="p-desc">בייגל שומשום מסורתי</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="bagel">
-                <img src="images/בייגל ביס.jpeg" alt="בייגל ביס" loading="lazy" width="600" height="400">
+                <img src="images/opt/בייגל ביס.jpg" alt="בייגל ביס" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">בייגל ביס</h3><p class="p-desc">בייגלים קטנים ופרקטיים</p></div>
             </div>
             <div class="p-card sr sr-d3" data-category="bagel">
-                <img src="images/בייגל פרצעל משקפיים.png" alt="בייגל פרצל משקפיים" loading="lazy" width="600" height="400">
+                <img src="images/opt/בייגל פרצעל משקפיים.jpg" alt="בייגל פרצל משקפיים" loading="lazy" width="800" height="1000">
                 <span class="p-badge">חדש!</span>
                 <div class="p-overlay"><span class="p-label">בייגלים</span><h3 class="p-name">פרצל משקפיים</h3><p class="p-desc">בייגל פרצל בעיצוב ייחודי</p></div>
             </div>
             <div class="p-card sr" data-category="bagel">
-                <img src="images/לחמניות המבורגר.png" alt="לחמניות המבורגר" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחמניות המבורגר.jpg" alt="לחמניות המבורגר" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמניות המבורגר</h3><p class="p-desc">רכות ואווריריות - לביס המושלם</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="bagel">
-                <img src="images/לחמניות ביס קטנות.png" alt="לחמניות ביס קטנות" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחמניות ביס קטנות.jpg" alt="לחמניות ביס קטנות" loading="lazy" width="800" height="1000">
                 <span class="p-badge">מומלץ</span>
                 <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמניות ביס</h3><p class="p-desc">לחמניות מיני — מושלמות לאירוח</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="bagel">
-                <img src="images/לחמניות ביס פרצל.png" alt="לחמניות ביס פרצל" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחמניות ביס פרצל.jpg" alt="לחמניות ביס פרצל" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">ביס פרצל</h3><p class="p-desc">לחמניות פרצל מיוחדות</p></div>
             </div>
             <div class="p-card sr" data-category="bagel">
-                <img src="images/לחמון ביס מתוק.png" alt="לחמון ביס מתוק" loading="lazy" width="600" height="400">
+                <img src="images/opt/לחמון ביס מתוק.jpg" alt="לחמון ביס מתוק" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">לחמון 3 ביס מתוק</h3><p class="p-desc">לחמון מושלם לצד ארוחת הבוקר או השקשוקה</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="bagel">
-                <img src="images/אצבע מתוק.png" alt="אצבע מתוק" loading="lazy" width="600" height="400">
+                <img src="images/opt/אצבע מתוק.jpg" alt="אצבע מתוק" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">אצבע מתוק</h3><p class="p-desc">לחמניית אצבע מתוקה ועדינה</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="bagel">
-                <img src="images/פלוט דגנים.png" alt="פלוט דגנים" loading="lazy" width="600" height="400">
+                <img src="images/opt/פלוט דגנים.jpg" alt="פלוט דגנים" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">לחמניות</span><h3 class="p-name">פלוט דגנים</h3><p class="p-desc">פלוט עשיר בדגנים מלאים</p></div>
             </div>
 
             <!-- באגטים ופיתות -->
             <div class="p-card sr sr-d1" data-category="baguette">
-                <img src="images/באגטים 2.png" alt="באגטים" loading="lazy" width="600" height="400">
+                <img src="images/opt/באגטים 2.jpg" alt="באגטים" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">באגטים</span><h3 class="p-name">באגטים</h3><p class="p-desc">באגטים טריים — פריכים מבחוץ, רכים מבפנים</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="baguette">
-                <img src="images/ביס בגט.png" alt="ביס באגט" loading="lazy" width="600" height="400">
+                <img src="images/opt/ביס בגט.jpg" alt="ביס באגט" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">באגטים</span><h3 class="p-name">ביס באגט</h3><p class="p-desc">באגט מיני — נוח ופרקטי</p></div>
             </div>
             <div class="p-card sr" data-category="baguette">
-                <img src="images/פיתה אנגל.png" alt="פיתה אנגלית" loading="lazy" width="600" height="400">
+                <img src="images/opt/פיתה אנגל.jpg" alt="פיתה אנגלית" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">פיתות</span><h3 class="p-name">פיתה ענן</h3><p class="p-desc">פיתה בשרנית שמחזיקה כל מנה</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="baguette">
-                <img src="images/פיה טוסט.png" alt="פיתה טוסט" loading="lazy" width="600" height="400">
+                <img src="images/opt/פיה טוסט.jpg" alt="פיתה טוסט" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">פיתות</span><h3 class="p-name">פיתה טוסט</h3><p class="p-desc">בייגל טוסט מושלם לטוסטים</p></div>
             </div>
 
             <!-- פרנות ופוקצ'ות -->
             <div class="p-card sr" data-category="flatbread">
-                <img src="images/תחתית לפיצה.png" alt="תחתית לפיצה" loading="lazy" width="600" height="400">
+                <img src="images/opt/תחתית לפיצה.jpg" alt="תחתית לפיצה" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">פרנות ופוקצ'ות</span><h3 class="p-name">תחתיות לפיצה</h3><p class="p-desc">בעבודת יד מסורתית</p></div>
             </div>
 
             <!-- בורקסים ומאפים מתוקים -->
             <div class="p-card sr" data-category="boureka">
-                <img src="images/בורקס נחש 1 קילו.png" alt="בורקס נחש 1 קילו" loading="lazy" width="600" height="400">
+                <img src="images/opt/בורקס נחש 1 קילו.jpg" alt="בורקס נחש 1 קילו" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">בורקסים</span><h3 class="p-name">בורקס נחש 1 ק"ג</h3><p class="p-desc">בורקס גדול במילויים מגוונים</p></div>
             </div>
             <div class="p-card sr sr-d1" data-category="boureka">
-                <img src="images/מאפים.png" alt="מגוון מאפים" loading="lazy" width="600" height="400">
+                <img src="images/opt/מאפים.jpg" alt="מגוון מאפים" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">מאפים</span><h3 class="p-name">מגוון מאפים</h3><p class="p-desc">מבחר מאפים מלוחים ומתוקים</p></div>
             </div>
             <div class="p-card sr sr-d2" data-category="boureka">
-                <img src="images/דונאטס.png" alt="דונאטס" loading="lazy" width="600" height="400">
+                <img src="images/opt/דונאטס.jpg" alt="דונאטס" loading="lazy" width="800" height="1000">
                 <div class="p-overlay"><span class="p-label">מאפים מתוקים</span><h3 class="p-name">מיני דונאטס</h3><p class="p-desc">דונאטסים צבעוניים בטעמים מפתיעים</p></div>
             </div>
         </div>
