@@ -8,18 +8,21 @@
     <meta property="og:title" content="מאפיית לב ארי | LEV ARI GROUP">
     <meta property="og:description" content="שיווק לחמים ודברי מאפה לבתי עסק — בתי קפה, מסעדות, קייטרינג ועוד">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://levari-group.com">
+    <meta property="og:url" content="https://www.levari-group.com/">
     <meta property="og:locale" content="he_IL">
-    <meta property="og:image" content="https://levari-group.com/images/logo.jpeg">
+    <meta property="og:image" content="https://www.levari-group.com/images/og-cover.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="מאפיית לב ארי — 1-800-20-99-99">
+    <meta property="og:image:alt" content="מאפיית לב ארי — לחמים ומאפים לבתי עסק">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://levari-group.com/images/logo.jpeg">
-    <link rel="canonical" href="https://levari-group.com">
+    <meta name="twitter:image" content="https://www.levari-group.com/images/og-cover.jpg">
+    <link rel="canonical" href="https://www.levari-group.com/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Suez+One&family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@300;400;600;700;800&family=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Rubik:wght@400;500;600;700;800;900&family=Suez+One&display=swap" rel="stylesheet">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -34,13 +37,6 @@
     }
     </script>
     <style>
-@font-face {
-    font-family: 'Gveret Levin';
-    src: url('fonts/GveretLevin-Regular.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
 /* =============================================
    RESET & VARIABLES
 ============================================= */
@@ -67,6 +63,7 @@
 }
 
 html { scroll-behavior: smooth; font-size: 18px; }
+#home, #about, #clients, #products, #contact { scroll-margin-top: 116px; }
 body {
     font-family: 'Rubik', 'Assistant', 'David Libre', sans-serif;
     color: var(--olive);
@@ -97,6 +94,8 @@ a:focus-visible, button:focus-visible {
     opacity: 0.6; transition: opacity 0.3s;
 }
 .a11y-toolbar:hover { opacity: 1; }
+.a11y-btn.a11y-toggle { display: none; }
+.a11y-tools { display: flex; flex-direction: column; gap: 5px; }
 .a11y-btn {
     width: 38px; height: 38px; border-radius: 50%; border: 1.5px solid var(--olive);
     background: var(--parchment); color: var(--olive); font-size: 0.9rem;
@@ -518,8 +517,6 @@ html.high-contrast { filter: contrast(1.4); }
 /* =============================================
    PRODUCTS
 ============================================= */
-.filter-bar { display: none; }
-
 /* Flip Category Cards - title front, illustration back */
 .category-cards {
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
@@ -567,6 +564,9 @@ html.high-contrast { filter: contrast(1.4); }
     transform: rotateY(180deg);
     padding: 0;
 }
+.hero-image-side picture,
+.about-img-wrap picture,
+.cat-back picture { display: contents; }
 .cat-back img {
     width: 100%; height: 100%;
     object-fit: cover;
@@ -698,7 +698,6 @@ html.high-contrast { filter: contrast(1.4); }
     background: #F5EFDE;
     cursor: pointer; transition: var(--transition);
 }
-.p-card.hidden-card { display: none; }
 .p-card img {
     width: 100%; height: 100%; object-fit: cover;
     object-position: center;
@@ -752,6 +751,15 @@ html.high-contrast { filter: contrast(1.4); }
     position: absolute; inset: -15%; background-size: cover;
     background-position: center; filter: brightness(0.25);
     will-change: transform;
+    background-image: url('images/parallax-spelt.jpg');
+}
+@supports (background-image: image-set(url('images/parallax-spelt.jpg') type('image/jpeg'))) {
+    .parallax-bg {
+        background-image: image-set(
+            url('images/parallax-spelt.webp') type('image/webp'),
+            url('images/parallax-spelt.jpg') type('image/jpeg')
+        );
+    }
 }
 .parallax-content {
     position: relative; z-index: 2; text-align: center;
@@ -769,30 +777,13 @@ html.high-contrast { filter: contrast(1.4); }
 }
 
 /* =============================================
-   STATS
-============================================= */
-.stats-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr);
-    max-width: 900px; margin: 0 auto; text-align: center;
-}
-.stat { padding: 2rem; position: relative; }
-.stat:not(:last-child)::after {
-    content: ''; position: absolute; left: 0; top: 25%; height: 50%;
-    width: 1px; background: rgba(254,252,246,0.1);
-}
-.stat-num {
-    font-family: 'Rubik', 'Suez One', serif; font-size: 3rem;
-    font-weight: 900; color: var(--gold-light); line-height: 1;
-}
-.stat-txt { font-size: 0.88rem; color: rgba(254,252,246,0.45); margin-top: 8px; font-weight: 600; }
-
-/* =============================================
    CONTACT
 ============================================= */
 .contact-layout {
     display: flex; justify-content: center;
 }
-.contact-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 720px; margin: 0 auto; }
+.contact-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 1080px; margin: 0 auto; }
+.hours-time { display: inline-block; white-space: nowrap; unicode-bidi: isolate; }
 .c-card {
     background: var(--white); border-radius: var(--radius); padding: 28px 20px;
     text-align: center; border: 1px solid rgba(61,61,51,0.06);
@@ -867,14 +858,14 @@ html.high-contrast { filter: contrast(1.4); }
     padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.05);
 }
 .footer-brand img { height: 60px; border-radius: 50%; margin-bottom: 1rem; opacity: 0.85; }
-.footer-brand p { font-size: 0.88rem; color: rgba(255,255,255,0.3); line-height: 1.8; max-width: 280px; }
+.footer-brand p { font-size: 0.88rem; color: #A8967F; line-height: 1.8; max-width: 280px; }
 .footer-col h4 {
     font-size: 0.72rem; font-weight: 800; color: var(--gold);
     letter-spacing: 3px; margin-bottom: 1.2rem;
 }
 .footer-col ul { list-style: none; }
 .footer-col li { margin-bottom: 0.7rem; }
-.footer-col a { color: rgba(255,255,255,0.35); text-decoration: none; font-size: 0.88rem; transition: var(--transition); }
+.footer-col a { color: #A8967F; text-decoration: none; font-size: 0.88rem; transition: var(--transition); }
 .footer-col a:hover { color: var(--gold-light); padding-right: 4px; }
 .footer-social { display: flex; gap: 8px; }
 .footer-social a {
@@ -892,9 +883,9 @@ html.high-contrast { filter: contrast(1.4); }
     max-width: 1200px; margin: 0 auto; padding-top: 20px;
     display: flex; justify-content: space-between; align-items: center;
 }
-.footer-bottom p { font-size: 0.75rem; color: rgba(255,255,255,0.15); }
+.footer-bottom p { font-size: 0.75rem; color: #A8967F; }
 .footer-bottom-links { display: flex; gap: 1.5rem; }
-.footer-bottom-links a { font-size: 0.75rem; color: rgba(255,255,255,0.2); text-decoration: none; transition: var(--transition); }
+.footer-bottom-links a { font-size: 0.75rem; color: #A8967F; text-decoration: none; transition: var(--transition); }
 .footer-bottom-links a:hover { color: var(--gold-light); }
 
 /* =============================================
@@ -981,6 +972,7 @@ html.high-contrast { filter: contrast(1.4); }
     .niches-grid { grid-template-columns: repeat(2, 1fr); }
     .products-grid { grid-template-columns: repeat(3, 1fr); }
     .footer-grid { grid-template-columns: 1fr 1fr; }
+    .contact-cards { grid-template-columns: 1fr 1fr; max-width: 720px; }
 }
 @media (max-width: 768px) {
     .navbar { padding: 0 1rem; }
@@ -1003,21 +995,48 @@ html.high-contrast { filter: contrast(1.4); }
     .niches-grid { grid-template-columns: 1fr; gap: 16px; }
     .niche-card { padding: 28px 20px; }
     .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .p-card { height: auto; }
-    .p-card .p-overlay { opacity: 1 !important; }
-    .p-card .p-label, .p-card .p-desc { opacity: 1 !important; transform: none !important; }
-    .stats-grid { grid-template-columns: 1fr 1fr; }
-    .stat:not(:last-child)::after { display: none; }
+    .p-card {
+        height: auto; aspect-ratio: auto; display: flex; flex-direction: column;
+        background: var(--white); overflow: hidden; border-radius: 12px;
+        box-shadow: 0 4px 14px rgba(61,61,51,0.08);
+    }
+    .p-card img {
+        width: 100%; height: auto; aspect-ratio: 4 / 5; flex: 0 0 auto;
+        border-radius: 0;
+    }
+    .p-card .p-overlay {
+        position: static; inset: auto; opacity: 1 !important;
+        background: none !important; padding: 10px 12px 12px;
+    }
+    .p-card:hover .p-overlay { background: none !important; }
+    .p-card .p-label, .p-card .p-desc, .p-card .p-name {
+        opacity: 1 !important; transform: none !important;
+    }
+    .p-card .p-label { color: var(--gold); }
+    .p-card .p-name { color: var(--olive); min-height: 0; font-size: 0.95rem; }
+    .p-card:hover .p-name { transform: none; }
+    .p-card .p-desc { color: var(--olive-lighter); min-height: 0; }
     .contact-layout { grid-template-columns: 1fr; }
     .contact-cards { grid-template-columns: 1fr 1fr; }
     .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
     .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
     .footer-bottom-links { justify-content: center; }
     .scroll-hint { display: none; }
-    .a11y-toolbar { right: 10px; }
+    .a11y-toolbar {
+        top: 39px; left: 56px; right: auto; transform: none;
+        opacity: 1; z-index: 1002;
+    }
+    .a11y-btn.a11y-toggle { display: flex; }
+    .a11y-tools { display: none; }
+    .a11y-toolbar.is-open .a11y-tools { display: flex; }
+    body.menu-open .a11y-toolbar { visibility: hidden; }
     .custom-cursor { display: none !important; }
-    .filter-btn { font-size: 0.8rem; padding: 6px 14px; }
-    .category-cards { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .category-cards { grid-template-columns: 1fr 1fr; gap: 14px; padding-bottom: 112px; }
+    .whatsapp-float, .instagram-float { width: 44px; height: 44px; left: 10px; }
+    .whatsapp-float { bottom: 10px; }
+    .instagram-float { bottom: 60px; }
+    .whatsapp-float svg { width: 24px; height: 24px; }
+    .instagram-float svg { width: 22px; height: 22px; }
     .cat-card h3 { font-size: 0.95rem; padding: 14px 8px 16px; }
     .cat-img { padding: 18px 16px 0; }
     .cat-modal-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -1048,15 +1067,20 @@ html.high-contrast { filter: contrast(1.4); }
 </div>
 
 <!-- ACCESSIBILITY TOOLBAR -->
-<div class="a11y-toolbar" role="toolbar" aria-label="כלי נגישות">
-    <button class="a11y-btn" id="fontUp" title="הגדל גופן" aria-label="הגדל גופן">א+</button>
-    <button class="a11y-btn" id="fontDown" title="הקטן גופן" aria-label="הקטן גופן">א-</button>
-    <button class="a11y-btn" id="contrastToggle" title="ניגודיות גבוהה" aria-label="ניגודיות גבוהה">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18V4c4.41 0 8 3.59 8 8s-3.59 8-8 8z"/></svg>
+<div class="a11y-toolbar" id="a11yToolbar" role="toolbar" aria-label="כלי נגישות">
+    <button type="button" class="a11y-btn a11y-toggle" id="a11yToggle" aria-expanded="false" aria-controls="a11yTools" title="כלי נגישות" aria-label="פתח כלי נגישות">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
     </button>
-    <button class="a11y-btn" id="a11yOpen" title="הצהרת נגישות" aria-label="הצהרת נגישות">
-        <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
-    </button>
+    <div class="a11y-tools" id="a11yTools">
+        <button type="button" class="a11y-btn" id="fontUp" title="הגדל גופן" aria-label="הגדל גופן">א+</button>
+        <button type="button" class="a11y-btn" id="fontDown" title="הקטן גופן" aria-label="הקטן גופן">א-</button>
+        <button type="button" class="a11y-btn" id="contrastToggle" title="ניגודיות גבוהה" aria-label="ניגודיות גבוהה">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18V4c4.41 0 8 3.59 8 8s-3.59 8-8 8z"/></svg>
+        </button>
+        <button type="button" class="a11y-btn" id="a11yOpen" title="הצהרת נגישות" aria-label="הצהרת נגישות">
+            <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
+        </button>
+    </div>
 </div>
 
 <!-- CUSTOM CURSOR -->
@@ -1111,7 +1135,10 @@ html.high-contrast { filter: contrast(1.4); }
         </div>
       </div>
       <div class="hero-image-side">
-        <img src="images/hero-breads-transparent.png" alt="איור של מגוון לחמים אומנותיים">
+        <picture>
+          <source srcset="images/hero-breads-transparent.webp" type="image/webp">
+          <img src="images/hero-breads-transparent.png?v=3" alt="איור של מגוון לחמים אומנותיים">
+        </picture>
       </div>
     </div>
     <div class="scroll-hint">
@@ -1163,7 +1190,10 @@ html.high-contrast { filter: contrast(1.4); }
         <div class="about-grid">
             <div class="about-img-wrap sr-right">
                 <div class="about-deco"></div>
-                <img src="images/bread-illustration.png" alt="איור לחמים ומאפים" class="about-illustration" loading="lazy">
+                <picture>
+                  <source srcset="images/bread-illustration.webp" type="image/webp">
+                  <img src="images/bread-illustration.png?v=3" alt="איור לחמים ומאפים" class="about-illustration" loading="lazy">
+                </picture>
             </div>
             <div class="about-text sr-left">
                 <span class="section-tag">הסיפור שלנו</span>
@@ -1274,37 +1304,37 @@ html.high-contrast { filter: contrast(1.4); }
             <button class="cat-card" data-category="sourdough" aria-label="פתח קטגוריית לחמי מחמצת">
                 <div class="cat-card-inner">
                     <div class="cat-front"><h3>לחמי מחמצת</h3></div>
-                    <div class="cat-back"><img src="images/cat-sourdough.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                    <div class="cat-back"><picture><source srcset="images/cat-sourdough.webp" type="image/webp"><img src="images/cat-sourdough.png?v=3" alt="" loading="lazy" onerror="this.style.opacity=0;"></picture></div>
                 </div>
             </button>
             <button class="cat-card" data-category="challah" aria-label="פתח קטגוריית חלות ושמיניות">
                 <div class="cat-card-inner">
                     <div class="cat-front"><h3>חלות ושמיניות</h3></div>
-                    <div class="cat-back"><img src="images/cat-challah.png" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                    <div class="cat-back"><picture><source srcset="images/cat-challah.webp" type="image/webp"><img src="images/cat-challah.png?v=3" alt="" loading="lazy" onerror="this.style.opacity=0;"></picture></div>
                 </div>
             </button>
             <button class="cat-card" data-category="bagel" aria-label="פתח קטגוריית בייגלים ולחמניות">
                 <div class="cat-card-inner">
                     <div class="cat-front"><h3>בייגלים ולחמניות</h3></div>
-                    <div class="cat-back"><img src="images/cat-bagel.png?v=2" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                    <div class="cat-back"><picture><source srcset="images/cat-bagel.webp" type="image/webp"><img src="images/cat-bagel.png?v=3" alt="" loading="lazy" onerror="this.style.opacity=0;"></picture></div>
                 </div>
             </button>
             <button class="cat-card" data-category="baguette" aria-label="פתח קטגוריית באגטים ופיתות">
                 <div class="cat-card-inner">
                     <div class="cat-front"><h3>באגטים ופיתות</h3></div>
-                    <div class="cat-back"><img src="images/cat-baguette.png?v=2" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                    <div class="cat-back"><picture><source srcset="images/cat-baguette.webp" type="image/webp"><img src="images/cat-baguette.png?v=3" alt="" loading="lazy" onerror="this.style.opacity=0;"></picture></div>
                 </div>
             </button>
             <button class="cat-card" data-category="flatbread" aria-label="פתח קטגוריית פרנות ופוקצ'ות">
                 <div class="cat-card-inner">
                     <div class="cat-front"><h3>פרנות ופוקצ'ות</h3></div>
-                    <div class="cat-back"><img src="images/cat-flatbread.png?v=2" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                    <div class="cat-back"><picture><source srcset="images/cat-flatbread.webp" type="image/webp"><img src="images/cat-flatbread.png?v=3" alt="" loading="lazy" onerror="this.style.opacity=0;"></picture></div>
                 </div>
             </button>
             <button class="cat-card" data-category="boureka" aria-label="פתח קטגוריית בורקסים ומאפים מתוקים">
                 <div class="cat-card-inner">
                     <div class="cat-front"><h3>בורקסים ומאפים מתוקים</h3></div>
-                    <div class="cat-back"><img src="images/cat-boureka.png?v=2" alt="" loading="lazy" onerror="this.style.opacity=0;"></div>
+                    <div class="cat-back"><picture><source srcset="images/cat-boureka.webp" type="image/webp"><img src="images/cat-boureka.png?v=3" alt="" loading="lazy" onerror="this.style.opacity=0;"></picture></div>
                 </div>
             </button>
         </div>
@@ -1475,7 +1505,7 @@ html.high-contrast { filter: contrast(1.4); }
 
 <!-- PARALLAX BANNER -->
 <div class="parallax-section">
-    <div class="parallax-bg" id="parallaxBg" style="background-image:url('images/לחם כוסמין חלק בתבנית.png')"></div>
+    <div class="parallax-bg" id="parallaxBg"></div>
     <div class="parallax-content sr">
         <h2><span>מאחורי כל מנה מוצלחת</span><span>יש לחם נכון</span></h2>
         <p>ספרו לנו על בית העסק שלכם ונתאם עבורכם פגישה אישית עם מגוון דוגמאות</p>
@@ -1506,13 +1536,18 @@ html.high-contrast { filter: contrast(1.4); }
                 <div class="c-card sr sr-d2">
                     <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div>
                     <h4>שעות פעילות</h4>
-                    <p>ימים א'-ה' 08:00-17:00</p>
-                    <p class="sub">שישי 08:00-12:00</p>
+                    <p>ימים א'-ה' <span dir="ltr" class="hours-time">08:00–17:00</span></p>
+                    <p class="sub">שישי <span dir="ltr" class="hours-time">08:00–12:00</span></p>
                 </div>
                 <div class="c-card sr sr-d3">
                     <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div>
                     <h4>אינסטגרם</h4>
                     <p><a href="https://www.instagram.com/lev_ari_group/" target="_blank" rel="noopener">lev_ari_group@</a></p>
+                </div>
+                <div class="c-card sr sr-d4">
+                    <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
+                    <h4>וואטסאפ</h4>
+                    <p><a href="https://wa.me/972549275592" target="_blank" rel="noopener"><span dir="ltr" class="hours-time">054-927-5592</span></a></p>
                 </div>
             </div>
         </div>
@@ -1639,12 +1674,14 @@ html.high-contrast { filter: contrast(1.4); }
         const isActive = hamburger.classList.toggle('active');
         mobileMenu.classList.toggle('active');
         hamburger.setAttribute('aria-expanded', isActive);
+        document.body.classList.toggle('menu-open', isActive);
         document.body.style.overflow = isActive ? 'hidden' : '';
     });
     window.closeMobile = function() {
         hamburger.classList.remove('active');
         mobileMenu.classList.remove('active');
         hamburger.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-open');
         document.body.style.overflow = '';
     };
 
@@ -1755,7 +1792,6 @@ html.high-contrast { filter: contrast(1.4); }
         } else {
             products.forEach(p => {
                 const clone = p.cloneNode(true);
-                clone.classList.remove('hidden-card');
                 modalGrid.appendChild(clone);
             });
         }
@@ -1797,26 +1833,6 @@ html.high-contrast { filter: contrast(1.4); }
         document.querySelectorAll('.cat-card').forEach(c => c.classList.add('touch-device'));
     }
 
-    // COUNTER
-    const cObs = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const el = entry.target, target = parseInt(el.dataset.target);
-                const dur = 2000, start = performance.now();
-                const ease = t => 1 - Math.pow(1 - t, 4);
-                function tick(now) {
-                    const p = Math.min((now - start) / dur, 1);
-                    el.textContent = Math.floor(ease(p) * target).toLocaleString();
-                    if (p < 1) requestAnimationFrame(tick);
-                    else el.textContent = target.toLocaleString() + '+';
-                }
-                requestAnimationFrame(tick);
-                cObs.unobserve(el);
-            }
-        });
-    }, { threshold: 0.5 });
-    document.querySelectorAll('.stat-num').forEach(el => cObs.observe(el));
-
     // SMOOTH SCROLL WITH OFFSET
     document.querySelectorAll('a[href^="#"]').forEach(a => {
         a.addEventListener('click', e => {
@@ -1829,6 +1845,20 @@ html.high-contrast { filter: contrast(1.4); }
     });
 
     // ACCESSIBILITY TOOLBAR
+    const a11yToggle = document.getElementById('a11yToggle');
+    const a11yToolbar = document.getElementById('a11yToolbar');
+    function setA11yOpen(open) {
+        a11yToolbar.classList.toggle('is-open', open);
+        a11yToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        a11yToggle.setAttribute('aria-label', open ? 'סגור כלי נגישות' : 'פתח כלי נגישות');
+    }
+    a11yToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setA11yOpen(!a11yToolbar.classList.contains('is-open'));
+    });
+    document.addEventListener('click', (e) => {
+        if (!a11yToolbar.contains(e.target)) setA11yOpen(false);
+    });
     let fontLevel = 0;
     document.getElementById('fontUp').addEventListener('click', () => {
         fontLevel = Math.min(fontLevel + 1, 2);
