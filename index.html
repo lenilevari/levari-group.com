@@ -52,6 +52,8 @@
     --gold: #B8860B;
     --gold-warm: #C4972F;
     --gold-light: #D4B064;
+    --gold-dark: #7A5C00;
+    --gold-btn-text: #342014;
     --gold-pale: rgba(184,134,11,0.08);
     --terracotta: #A0522D;
     --brown-deep: #2A2520;
@@ -92,7 +94,7 @@ a:focus-visible, button:focus-visible {
 .a11y-toolbar {
     position: fixed; right: 12px; top: 50%; transform: translateY(-50%);
     z-index: 950; display: flex; flex-direction: column; gap: 5px;
-    opacity: 0.6; transition: opacity 0.3s;
+    opacity: 0.88; transition: opacity 0.3s;
 }
 .a11y-toolbar:hover { opacity: 1; }
 .a11y-btn.a11y-toggle { display: none; }
@@ -174,12 +176,12 @@ html.high-contrast { filter: contrast(1.4); }
 .nav-links a:hover { color: var(--gold); }
 
 .nav-cta-link {
-    background: var(--gold) !important; color: var(--parchment) !important;
+    background: var(--gold) !important; color: var(--gold-btn-text) !important;
     padding: 8px 24px; border-radius: 30px; font-weight: 700 !important;
     letter-spacing: 0.5px;
 }
 .nav-cta-link::after { display: none !important; }
-.nav-cta-link:hover { background: var(--olive) !important; transform: scale(1.03); }
+.nav-cta-link:hover { background: var(--olive) !important; color: var(--parchment) !important; transform: scale(1.03); }
 
 .hamburger {
     display: none; width: 30px; height: 20px; position: relative;
@@ -344,8 +346,8 @@ html.high-contrast { filter: contrast(1.4); }
     transition: var(--transition); cursor: pointer; border: none;
     font-family: 'Rubik', 'Assistant', sans-serif;
 }
-.btn-gold { background: var(--gold); color: var(--parchment); box-shadow: 0 6px 20px rgba(184,134,11,0.25); }
-.btn-gold:hover { background: var(--gold-warm); transform: translateY(-3px); box-shadow: 0 12px 30px rgba(184,134,11,0.4); }
+.btn-gold { background: var(--gold); color: var(--gold-btn-text); box-shadow: 0 6px 20px rgba(184,134,11,0.25); }
+.btn-gold:hover { background: var(--gold-warm); color: var(--gold-btn-text); transform: translateY(-3px); box-shadow: 0 12px 30px rgba(184,134,11,0.4); }
 .btn-outline { background: rgba(255,246,230,0.85); color: var(--olive); border: 1.5px solid var(--olive); }
 .btn-outline:hover { background: var(--olive); color: var(--gold-light); border-color: var(--olive); transform: translateY(-3px); }
 .btn svg { width: 18px; height: 18px; fill: currentColor; }
@@ -355,7 +357,7 @@ html.high-contrast { filter: contrast(1.4); }
     position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
     z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 8px;
 }
-.scroll-hint span { font-size: 0.7rem; letter-spacing: 3px; color: rgba(61,61,51,0.5); }
+.scroll-hint span { font-size: 0.7rem; letter-spacing: 3px; color: rgba(61,61,51,0.85); }
 .scroll-mouse {
     width: 22px; height: 34px; border: 1.5px solid rgba(61,61,51,0.4);
     border-radius: 12px; position: relative;
@@ -385,7 +387,7 @@ html.high-contrast { filter: contrast(1.4); }
 .marquee-item { display: flex; align-items: center; gap: 2rem; padding: 0 2rem; white-space: nowrap; flex-shrink: 0; }
 .marquee-item span {
     font-family: 'Rubik', 'Suez One', serif; font-size: 0.9rem;
-    font-weight: 500; color: rgba(254,252,246,0.45); letter-spacing: 2px;
+    font-weight: 500; color: rgba(254,252,246,0.78); letter-spacing: 2px;
 }
 .marquee-dot { width: 4px; height: 4px; background: var(--gold); border-radius: 50%; opacity: 0.4; }
 
@@ -401,7 +403,7 @@ html.high-contrast { filter: contrast(1.4); }
 .section-tag {
     display: inline-block; font-family: 'Rubik', 'Suez One', serif;
     font-size: 0.78rem; font-weight: 500; letter-spacing: 5px;
-    color: var(--gold); margin-bottom: 12px;
+    color: var(--gold-dark); margin-bottom: 12px;
 }
 .section-dark .section-tag { color: var(--gold-light); }
 .section-title {
@@ -458,7 +460,7 @@ html.high-contrast { filter: contrast(1.4); }
     display: flex; align-items: center; justify-content: center;
 }
 .about-feat-icon svg { width: 20px; height: 20px; fill: var(--gold); }
-.about-feat h4 { font-size: 0.92rem; font-weight: 800; margin-bottom: 2px; }
+.about-feat h3 { font-size: 0.92rem; font-weight: 800; margin-bottom: 2px; }
 .about-feat span { font-size: 0.8rem; color: var(--olive-lighter); }
 
 /* =============================================
@@ -614,6 +616,7 @@ html.high-contrast { filter: contrast(1.4); }
 }
 
 /* Modal */
+.cat-modal[hidden] { display: none !important; }
 .cat-modal {
     position: fixed; inset: 0; z-index: 9999;
     display: flex; align-items: center; justify-content: center;
@@ -773,7 +776,7 @@ html.high-contrast { filter: contrast(1.4); }
     color: var(--parchment); margin-bottom: 16px; letter-spacing: 2px;
 }
 .parallax-content p {
-    font-size: 1.15rem; color: rgba(254,252,246,0.6);
+    font-size: 1.15rem; color: rgba(254,252,246,0.88);
     margin-bottom: 2rem; line-height: 1.8;
 }
 
@@ -803,7 +806,7 @@ html.high-contrast { filter: contrast(1.4); }
     justify-content: center; margin: 0 auto 12px;
 }
 .c-card-icon svg { width: 22px; height: 22px; fill: var(--gold); }
-.c-card h4 { font-size: 0.7rem; font-weight: 800; color: var(--olive-lighter); letter-spacing: 3px; margin-bottom: 6px; }
+.c-card h3 { font-size: 0.7rem; font-weight: 800; color: var(--olive-light); letter-spacing: 3px; margin-bottom: 6px; }
 .c-card p, .c-card a { font-size: 1rem; font-weight: 700; color: var(--olive); text-decoration: none; }
 .c-card a:hover { color: var(--gold); }
 .c-card .sub { font-size: 0.8rem; font-weight: 400; color: var(--olive-lighter); margin-top: 4px; }
@@ -812,7 +815,7 @@ html.high-contrast { filter: contrast(1.4); }
     box-shadow: var(--shadow-sm); border: 1px solid rgba(61,61,51,0.06);
 }
 .contact-map iframe { width: 100%; height: 100%; min-height: 380px; border: none; }
-.delivery-card h4 { letter-spacing: 0.4px; }
+.delivery-card h3 { letter-spacing: 0.4px; }
 
 /* Quote request — opens WhatsApp, stores nothing */
 .quote-block {
@@ -957,7 +960,7 @@ html.high-contrast { filter: contrast(1.4); }
     font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 900;
     color: var(--parchment); margin-bottom: 10px; position: relative; letter-spacing: 2px;
 }
-.cta p { font-size: 1.05rem; color: rgba(254,252,246,0.4); margin-bottom: 2rem; position: relative; }
+.cta p { font-size: 1.05rem; color: rgba(254,252,246,0.82); margin-bottom: 2rem; position: relative; }
 
 /* =============================================
    FOOTER
@@ -970,8 +973,8 @@ html.high-contrast { filter: contrast(1.4); }
 }
 .footer-brand img { height: 60px; border-radius: 50%; margin-bottom: 1rem; opacity: 0.85; }
 .footer-brand p { font-size: 0.88rem; color: #A8967F; line-height: 1.8; max-width: 280px; }
-.footer-col h4 {
-    font-size: 0.72rem; font-weight: 800; color: var(--gold);
+.footer-col h3 {
+    font-size: 0.72rem; font-weight: 800; color: var(--gold-light);
     letter-spacing: 3px; margin-bottom: 1.2rem;
 }
 .footer-col ul { list-style: none; }
@@ -1077,7 +1080,7 @@ html.high-contrast { filter: contrast(1.4); }
     }
     .about-feat-icon { width: 36px; height: 36px; min-width: 36px; }
     .about-feat-icon svg { width: 18px; height: 18px; }
-    .about-feat h4 { font-size: 0.88rem; margin-bottom: 2px; }
+    .about-feat h3 { font-size: 0.88rem; margin-bottom: 2px; }
     .about-feat span { font-size: 0.75rem; line-height: 1.3; }
     .about-deco { display: none; }
     .niches-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1123,7 +1126,7 @@ html.high-contrast { filter: contrast(1.4); }
     .p-card .p-label, .p-card .p-desc, .p-card .p-name {
         opacity: 1 !important; transform: none !important;
     }
-    .p-card .p-label { color: var(--gold); }
+    .p-card .p-label { color: var(--gold-dark); }
     .p-card .p-name { color: var(--olive); min-height: 0; font-size: 0.95rem; }
     .p-card:hover .p-name { transform: none; }
     .p-card .p-desc { color: var(--olive-lighter); min-height: 0; }
@@ -1156,6 +1159,26 @@ html.high-contrast { filter: contrast(1.4); }
     .cat-modal-body { padding: 1rem; }
     .cat-modal { padding: 1rem 0.5rem; }
     .parallax-bg { background-attachment: scroll !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    .preloader-logo,
+    .lev-ari-img,
+    .hero-tag .pulse,
+    .scroll-mouse::after,
+    .whatsapp-float,
+    .instagram-float,
+    .about-illustration {
+        animation: none !important;
+    }
+    .marquee-track { transform: none !important; }
+    .sr, .sr-left, .sr-right { opacity: 1; transform: none; }
 }
 @media (max-width: 480px) {
     .products-grid { grid-template-columns: 1fr; }
@@ -1274,10 +1297,12 @@ html.high-contrast { filter: contrast(1.4); }
     const track = document.getElementById('marqueeTrack');
     const origItems = Array.from(track.children);
     const numOriginal = origItems.length;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     // שכפול עד שיש מספיק למלא מסך פי 4
     while(track.scrollWidth < window.innerWidth * 4){
         origItems.forEach(item => track.appendChild(item.cloneNode(true)));
     }
+    if (reduceMotion) return;
     // חישוב רוחב סט אחד ע"י מדידת מיקום האלמנט ה-7 פחות הראשון
     const allItems = track.children;
     const oneSetWidth = allItems[numOriginal].getBoundingClientRect().left - allItems[0].getBoundingClientRect().left;
@@ -1314,19 +1339,19 @@ html.high-contrast { filter: contrast(1.4); }
                 <div class="about-features">
                     <div class="about-feat sr sr-d1">
                         <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M12 22a3 3 0 0 0 3-3H9a3 3 0 0 0 3 3zm-2-5h4v-2c2.1-.5 4-2.3 4-4.5C18 7.4 15.3 5 12 5S6 7.4 6 10.5c0 2.2 1.9 4 4 4.5v2z"/></svg></div>
-                        <div><h4>עבודת יד</h4><span>הכל מיוצר בהכנה ידנית</span></div>
+                        <div><h3>עבודת יד</h3><span>הכל מיוצר בהכנה ידנית</span></div>
                     </div>
                     <div class="about-feat sr sr-d2">
                         <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg></div>
-                        <div><h4>פריסה רחבה</h4><span>מגיעים לכל בית עסק</span></div>
+                        <div><h3>פריסה רחבה</h3><span>מגיעים לכל בית עסק</span></div>
                     </div>
                     <div class="about-feat sr sr-d3">
                         <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div>
-                        <div><h4>טרי כל יום</h4><span>אפייה לאורך כל היום</span></div>
+                        <div><h3>טרי כל יום</h3><span>אפייה לאורך כל היום</span></div>
                     </div>
                     <div class="about-feat sr sr-d4">
                         <div class="about-feat-icon"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
-                        <div><h4>מגוון עצום</h4><span>+300 סוגי לחמים ודברי מאפה</span></div>
+                        <div><h3>מגוון עצום</h3><span>+300 סוגי לחמים ודברי מאפה</span></div>
                     </div>
                 </div>
             </div>
@@ -1641,28 +1666,28 @@ html.high-contrast { filter: contrast(1.4); }
             <div class="contact-cards">
                 <div class="c-card sr">
                     <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
-                    <h4>טלפון</h4>
+                    <h3>טלפון</h3>
                     <p><a href="tel:1800209999">1-800-20-99-99</a></p>
                 </div>
                 <div class="c-card sr sr-d2">
                     <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div>
-                    <h4>שעות פעילות</h4>
+                    <h3>שעות פעילות</h3>
                     <p>ימים א'-ה' <span dir="ltr" class="hours-time">08:00–17:00</span></p>
                     <p class="sub">שישי <span dir="ltr" class="hours-time">08:00–12:00</span></p>
                 </div>
                 <div class="c-card sr sr-d3">
                     <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></div>
-                    <h4>אינסטגרם</h4>
+                    <h3>אינסטגרם</h3>
                     <p><a href="https://www.instagram.com/lev_ari_group/" target="_blank" rel="noopener">lev_ari_group@</a></p>
                 </div>
                 <div class="c-card sr sr-d4">
                     <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
-                    <h4>וואטסאפ</h4>
+                    <h3>וואטסאפ</h3>
                     <p><a href="https://wa.me/972549275592" target="_blank" rel="noopener"><span dir="ltr" class="hours-time">054-927-5592</span></a></p>
                 </div>
                 <div class="c-card delivery-card sr sr-d5">
                     <div class="c-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></div>
-                    <h4>אזורי חלוקה:</h4>
+                    <h3>אזורי חלוקה:</h3>
                     <p>אזור המרכז</p>
                 </div>
             </div>
@@ -1750,10 +1775,10 @@ html.high-contrast { filter: contrast(1.4); }
     <div class="footer-grid">
         <div class="footer-brand">
             <img src="images/logo.jpeg" alt="מאפיית לב ארי" width="60" height="60" loading="lazy">
-            <p>מאפיית לב ארי — כבר למעלה מ־ 10 שנים מספקים לחמים ומאפים איכותיים לבתי עסק בכל הארץ.</p>
+            <p>מאפיית לב ארי — כבר למעלה מ־ 10 שנים מספקים לחמים ומאפים איכותיים לבתי עסק באזור המרכז.</p>
         </div>
         <div class="footer-col">
-            <h4>ניווט</h4>
+            <h3>ניווט</h3>
             <ul>
                 <li><a href="#home">ראשי</a></li>
                 <li><a href="#about">מי אנחנו</a></li>
@@ -1763,7 +1788,7 @@ html.high-contrast { filter: contrast(1.4); }
             </ul>
         </div>
         <div class="footer-col">
-            <h4>קטגוריות</h4>
+            <h3>קטגוריות</h3>
             <ul>
                 <li><a href="#products">לחמי מחמצת</a></li>
                 <li><a href="#products">חלות ושמיניות</a></li>
@@ -1774,7 +1799,7 @@ html.high-contrast { filter: contrast(1.4); }
             </ul>
         </div>
         <div class="footer-col">
-            <h4>עקבו אחרינו</h4>
+            <h3>עקבו אחרינו</h3>
             <div class="footer-social">
                 <a href="https://www.instagram.com/lev_ari_group/" target="_blank" rel="noopener" aria-label="אינסטגרם">
                     <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
@@ -1794,7 +1819,7 @@ html.high-contrast { filter: contrast(1.4); }
 
 <!-- CATEGORY MODAL -->
 <div class="cat-modal" id="catModal" role="dialog" aria-modal="true" aria-labelledby="catModalTitle" hidden>
-    <div class="cat-modal-dialog">
+    <div class="cat-modal-dialog" tabindex="-1">
         <div class="cat-modal-header">
             <div class="cat-modal-title" id="catModalTitle"><span data-title>קטגוריה</span></div>
             <button class="cat-modal-close" aria-label="סגור" id="catModalClose">
@@ -1877,6 +1902,7 @@ html.high-contrast { filter: contrast(1.4); }
     (function(){
         const heroImg = document.querySelector('.hero-image-side');
         if (!heroImg || !window.matchMedia('(pointer: fine)').matches) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         const palette = ['#8B6F4E', '#6B4A2E', '#5C3D1F', '#A0805E', '#7A5C3A', '#3D2817'];
         let lastSpawn = 0;
         heroImg.addEventListener('mousemove', (e) => {
@@ -1938,7 +1964,7 @@ html.high-contrast { filter: contrast(1.4); }
 
     // PARALLAX
     const pBg = document.getElementById('parallaxBg');
-    if (pBg && window.matchMedia('(pointer: fine)').matches) {
+    if (pBg && window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         window.addEventListener('scroll', () => {
             const r = pBg.parentElement.getBoundingClientRect();
             if (r.bottom > 0 && r.top < window.innerHeight) {
@@ -1959,10 +1985,17 @@ html.high-contrast { filter: contrast(1.4); }
         boureka: 'בורקסים ומאפים מתוקים'
     };
     const modal = document.getElementById('catModal');
+    const modalDialog = modal.querySelector('.cat-modal-dialog');
     const modalGrid = document.getElementById('catModalGrid');
     const modalTitle = modal.querySelector('[data-title]');
     const modalClose = document.getElementById('catModalClose');
-    function openCategory(cat) {
+    let lastCategoryOpener = null;
+    function getModalFocusable() {
+        return Array.from(modal.querySelectorAll('a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])'))
+            .filter((el) => !el.hasAttribute('hidden') && el.getClientRects().length > 0);
+    }
+    function openCategory(cat, opener) {
+        lastCategoryOpener = opener || document.activeElement;
         const products = allProductCards.filter(p => p.dataset.category === cat);
         modalTitle.textContent = catLabels[cat] || 'קטגוריה';
         modalGrid.innerHTML = '';
@@ -1975,23 +2008,34 @@ html.high-contrast { filter: contrast(1.4); }
             });
         }
         modal.hidden = false;
-        requestAnimationFrame(() => modal.classList.add('open'));
+        requestAnimationFrame(() => {
+            modal.classList.add('open');
+            modalClose.focus();
+        });
         document.body.style.overflow = 'hidden';
     }
     function closeCategory() {
+        if (modal.hidden && !modal.classList.contains('open')) return;
         modal.classList.remove('open');
         document.body.style.overflow = '';
-        setTimeout(() => { modal.hidden = true; modalGrid.innerHTML = ''; }, 380);
+        const opener = lastCategoryOpener;
+        lastCategoryOpener = null;
+        const hideDelay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 380;
+        setTimeout(() => {
+            modal.hidden = true;
+            modalGrid.innerHTML = '';
+            if (opener && typeof opener.focus === 'function') opener.focus();
+        }, hideDelay);
     }
     const isTouchOnly = window.matchMedia('(hover: none)').matches;
     document.querySelectorAll('.cat-card').forEach(card => {
         card.addEventListener('click', (e) => {
             // Touch-only devices: single click → open modal directly (image is always shown)
             if (isTouchOnly) {
-                openCategory(card.dataset.category);
+                openCategory(card.dataset.category, card);
                 return;
             }
-            openCategory(card.dataset.category);
+            openCategory(card.dataset.category, card);
         });
     });
     // Close any flipped card when tapping outside (mobile)
@@ -2005,7 +2049,30 @@ html.high-contrast { filter: contrast(1.4); }
         if (e.target === modal) closeCategory();
     });
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('open')) closeCategory();
+        if (!modal.classList.contains('open')) return;
+        if (e.key === 'Escape') {
+            closeCategory();
+            return;
+        }
+        if (e.key !== 'Tab') return;
+        const focusable = getModalFocusable();
+        if (!focusable.length) {
+            e.preventDefault();
+            modalDialog.focus();
+            return;
+        }
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+        } else if (!modal.contains(document.activeElement)) {
+            e.preventDefault();
+            first.focus();
+        }
     });
     // Touch device support: tap to flip, second tap to open
     if (window.matchMedia('(hover: none)').matches) {
@@ -2018,7 +2085,8 @@ html.high-contrast { filter: contrast(1.4); }
             const t = document.querySelector(a.getAttribute('href'));
             if (t) {
                 e.preventDefault();
-                window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - navbar.offsetHeight, behavior: 'smooth' });
+                const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - navbar.offsetHeight, behavior: reduceMotion ? 'auto' : 'smooth' });
             }
         });
     });
